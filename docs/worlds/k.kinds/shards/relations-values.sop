@@ -16,7 +16,7 @@
 @k.kinds.relation.k.values.position.column k.kinds.relation type=k.values.position key=column subject=position object=value object_type=k.values.position found=value core.source="hand-core 1"
 @k.kinds.relation.k.values.position.row k.kinds.relation type=k.values.position key=row subject=position object=value object_type=k.values.position found=value core.source="hand-core 1"
 @k.kinds.relation.k.values.position.depth k.kinds.relation type=k.values.position key=depth subject=position object=value object_type=k.values.position found=value core.source="hand-core 1"
-@k.kinds.relation.k.values.reply.opposite k.kinds.relation type=k.values.reply key=opposite subject=reply object=value object_type=k.values.reply found=value core.source="hand-core 1"
+@k.kinds.relation.k.values.reply.opposite k.kinds.relation type=k.values.reply key=opposite subject=reply object=value object_type=k.city-records.country object_type=k.values.reply found=value core.source="hand-core 1"
 @k.kinds.relation.k.values.scale.about k.kinds.relation type=k.values.scale key=about subject=scale object=text found=schema core.source="hand-core 1"
 @k.kinds.relation.k.values.scale.steps k.kinds.relation type=k.values.scale key=steps subject=scale object=number found=schema core.source="hand-core 1"
 @k.kinds.relation.k.values.set_word.picks k.kinds.relation type=k.values.set_word key=picks subject="set word" object=value object_type=k.values.set_word found=value core.source="hand-core 1"

@@ -1,3 +1,4 @@
+import {writeShards} from './import/lib.mjs';
 // Block "00:05" item 1 (reviewer, 2026-11-15): which keys of the catalog a composition may narrate, how salient each is,
 // and in which form it is said. PSys2's first compositions narrated metadata ("Chad has a code of TCD, a formal of
 // Republic of Chad") and said every attribute as "has a X of Y". One fact `k.attributes.narration` per slot of every
@@ -35,6 +36,8 @@ const q = (s) => (/^[a-z][\w.]*$/.test(String(s)) ? String(s) : JSON.stringify(S
 
 // Types that are machinery, not things a composition is about: by world (every type of it) or by type.
 export const MACHINERY = {
+  'k.city-records.asset': 'the immutable shard inventory of a source catalog',
+  'k.city-records.country': 'the companion country code table used by the gazetteer',
   'k.biographies.asset': 'the immutable shard inventory of a source catalog',
   'k.expect': 'what a planner fills in when a request does not say it', 'k.motion': 'how a drawn face moves over time', 'k.procedures': 'how goals are reached, steps for a planner',
   'k.genres': 'how documents are built', 'k.interest': 'how interest is computed', 'k.story': 'how stories are built',
@@ -57,6 +60,7 @@ export const MACHINERY = {
 
 // Keys of a type that is otherwise narrated which are machinery themselves, by type.key (reviewer 15:00).
 export const MACHINE_KEYS = {
+  'k.city-records.city.timezone': 'the IANA time zone identifier of a source record',
   'k.actions.action.holds': 'typed possession effects for a reader of word problems (storyState)',
   'k.actions.action.money': 'typed possession effects for a reader of word problems (storyState)',
 };
@@ -169,10 +173,10 @@ export function narration(root = WORLDS_DIR) {
   return rows;
 }
 
-export function narrationShard(rows) {
+export function narrationShard(rows, name = 'narration') {
   const yes = rows.filter((r) => r.narrate === 'yes').length;
   const head = [
-    `# k.attributes/shards/narration: which keys of the catalog a composition may narrate (${yes} of ${rows.length} slots of the k.* types), how salient each is and in which form it is said (block 00:05 item 1).`,
+    `# k.attributes/shards/${name}: which keys of the catalog a composition may narrate (${yes} of ${rows.length} slots of the k.* types), how salient each is and in which form it is said (block 00:05 item 1).`,
     '# sources: hand-core 1 (computed by rules from the catalog\'s own facts: k.attributes.typical and found, k.attributes.shows, k.units.measure, k.faces slots, tests/*.questions.jsonl)',
     '# license: CC0-1.0',
     '# script: tools/narration-core.mjs',
@@ -183,9 +187,31 @@ export function narrationShard(rows) {
   return `${head.join('\n')}\n${lines.join('\n')}\n`;
 }
 
+export function narrationFiles(rows) {
+  const files={};
+  let part=[], size=0;
+  function flush() {
+    const index=Object.keys(files).length;
+    const name=index?'narration-'+String(index+1).padStart(2,'0'):'narration';
+    files[name+'.sop']=narrationShard(part,name);
+    part=[];size=0;
+  }
+  for(const row of rows) {
+    const estimate=Buffer.byteLength(narrationShard([row]).split('\n').at(-2))+1;
+    if(size+estimate>306000||part.length>=1800)flush();
+    part.push(row);size+=estimate;
+  }
+  if(part.length)flush();
+  return files;
+}
+export function readNarration() {
+  const dir=join(WORLDS_DIR,'k.attributes/shards');
+  return readdirSync(dir).filter(name=>/^narration(?:-\d+)?\.sop$/u.test(name)).sort()
+    .map(name=>readFileSync(join(dir,name),'utf8')).join('\n');
+}
 if (process.argv[1]?.endsWith('narration-core.mjs')) {
   const rows = narration();
-  writeFileSync(join(WORLDS_DIR, 'k.attributes/shards/narration.sop'), narrationShard(rows));
+  writeShards(join(WORLDS_DIR, 'k.attributes/shards'), narrationFiles(rows), 'narration');
   const by = (k) => Object.entries(rows.reduce((m, r) => ({ ...m, [r[k] ?? '-']: (m[r[k] ?? '-'] ?? 0) + 1 }), {})).map(([x, n]) => `${x} ${n}`).join(', ');
   console.log(`narration: ${rows.length} slots; narrate ${by('narrate')}; form ${by('form')}; why ${by('why')}`);
 }

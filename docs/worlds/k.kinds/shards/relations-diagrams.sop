@@ -17,7 +17,7 @@
 @k.kinds.relation.k.diagrams.kind.arranged k.kinds.relation type=k.diagrams.kind key=arranged subject=kind object=group object_type=k.layouts.layout found=declared object_by=name core.source="hand-core 1"
 @k.kinds.relation.k.diagrams.kind.edges k.kinds.relation type=k.diagrams.kind key=edges subject=kind object=value found=schema core.source="hand-core 1"
 @k.kinds.relation.k.diagrams.kind.role k.kinds.relation type=k.diagrams.kind key=role subject=kind object=value found=schema core.source="hand-core 1"
-@k.kinds.relation.k.diagrams.kind.groups k.kinds.relation type=k.diagrams.kind key=groups subject=kind object=value object_type=k.values.reply found=value core.source="hand-core 1"
+@k.kinds.relation.k.diagrams.kind.groups k.kinds.relation type=k.diagrams.kind key=groups subject=kind object=value object_type=k.city-records.country object_type=k.values.reply found=value core.source="hand-core 1"
 @k.kinds.relation.k.diagrams.kind.usual_for k.kinds.relation type=k.diagrams.kind key=usual_for subject=kind object=text found=schema core.source="hand-core 1"
 @k.kinds.relation.k.diagrams.kind.source k.kinds.relation type=k.diagrams.kind key=source subject=kind object=thing object_type=k.diagrams.source found=declared object_by=name core.source="hand-core 1"
 @k.kinds.relation.k.diagrams.port.shape k.kinds.relation type=k.diagrams.port key=shape subject=port object=value object_type=k.shapes.shape object_sense=shape found=value core.source="hand-core 1"

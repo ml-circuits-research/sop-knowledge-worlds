@@ -6,15 +6,16 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse } from '../tools/sopworld/sopworld.mjs';
 import { WORLDS_DIR } from '../tools/lib/worlds.mjs';
-import { narration, narrationShard } from '../tools/narration-core.mjs';
+import { narration, narrationFiles, readNarration } from '../tools/narration-core.mjs';
 
 const tok = (t) => (t?.startsWith('"') ? JSON.parse(t) : t);
 const one = (w, k) => tok(w.attrs[k]?.[0]);
-const rows = parse(readFileSync(join(WORLDS_DIR, 'k.attributes/shards/narration.sop'), 'utf8'));
+const rows = parse(readNarration());
 const by = new Map(rows.map((r) => [`${one(r, 'type')}.${one(r, 'key')}`, r]));
 
 test('narration: the shard is what the tool computes; one fact per slot of every k.* type', () => {
-  assert.equal(readFileSync(join(WORLDS_DIR, 'k.attributes/shards/narration.sop'), 'utf8'), narrationShard(narration()));
+  for(const [name,content] of Object.entries(narrationFiles(narration())))
+    assert.equal(readFileSync(join(WORLDS_DIR,'k.attributes/shards',name),'utf8'),content);
   const slots = readdirSync(WORLDS_DIR).filter((d) => d.startsWith('k.') && existsSync(join(WORLDS_DIR, d, 'schema.sop')))
     .flatMap((d) => parse(readFileSync(join(WORLDS_DIR, d, 'schema.sop'), 'utf8')).filter((w) => w.type === 'core.slot' && one(w, 'of').startsWith(`${d}.`)).map((w) => `${one(w, 'of')}.${one(w, 'key')}`));
   assert.deepEqual([...by.keys()].sort(), [...new Set(slots)].sort());

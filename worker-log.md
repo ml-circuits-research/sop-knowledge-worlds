@@ -6969,3 +6969,5 @@ round-trip matched structurally. The separate distribution preserves the
 original release bytes.
 
 2026-12-10 — k.biographies: mechanically imported the full Pantheon 1.0 PERSON TSV with all 23 source columns and reported birthplace, birth year and precision projections. 11,341 person wires, 51 fact shards and 9,443,341 fact bytes. Validator loaded the schema and 51 fact shards in 996.3 ms with zero warnings. The full validator checked 1,450 files with zero errors. Reconstructed every field from the published SOP. The general narration tool skips preserved raw source fields and this world's shard inventory so country codes and page-view metadata are not presented as prose attributes.
+
+2026-12-10 — k.city-records: pinned the official GeoNames 2026-12-10 cities15000 and countryInfo release. Canonical SOP preserves 34,272 cities and 252 country records, 19 original columns per table. Wrote 98 fact shards at 26,628,347 bytes. Source-column reconstruction and byte-for-byte regeneration passed. The general narration policy now shards output below the published size limit and keeps raw metadata separate from public fields.

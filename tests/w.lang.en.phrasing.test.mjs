@@ -1,3 +1,4 @@
+import {readNarration} from '../tools/narration-core.mjs';
 // Block "00:05" item 2: how each attribute of the catalog is said (w.lang.en.phrasing), read back by w.lang.en's own
 // frames. Every key a composition may narrate (k.attributes.narration narrate=yes) is realised from a real fact of the
 // catalog with its template (its own, or its form's) and read by the frames of the set acts.state to the act change
@@ -17,7 +18,7 @@ const one = (w, k) => v(w, k)[0];
 const shardsOf = (id) => { const d = join(WORLDS_DIR, id, 'shards'); return readdirSync(d).filter((f) => f.endsWith('.sop')).sort().map((f) => readFileSync(join(d, f), 'utf8')); };
 const all = shardsOf('w.lang.en').flatMap((t) => parse(t));
 const actions = shardsOf('k.actions').flatMap((t) => parse(t));
-const narration = parse(readFileSync(join(WORLDS_DIR, 'k.attributes/shards/narration.sop'), 'utf8'));
+const narration = parse(readNarration());
 const phrasings = all.filter((w) => w.type === 'w.lang.en.phrasing');
 const toks = (s) => String(s).toLowerCase().replace(/[.?!,;:()]+/g, ' ').replace(/['\u2019]/g, '').trim().split(/\s+/).filter(Boolean); // as the reader
 const dets = new Set(all.filter((w) => w.type === 'w.lang.en.det').map((d) => one(d, 'text')));

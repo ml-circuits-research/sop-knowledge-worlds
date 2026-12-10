@@ -11,7 +11,7 @@ Values are compared as sopworld compares them (since 0.109): a quoted atom and t
 
 - declared joins: **288** in 46 worlds; distinct values 11535, meeting a target 11475 (99.5 %), open 60
 - broken (under half of the values meet a target, or the target is not declared): **0**
-- undeclared keys whose values the value share joins to a type: **74**; left undeclared on purpose: 5; keys with an enum, never suggested: 57
+- undeclared keys whose values the value share joins to a type: **76**; left undeclared on purpose: 5; keys with an enum, never suggested: 58
 
 ## Declared joins
 
@@ -358,6 +358,7 @@ whose slot has an enum is never suggested here (see the last section).
 | k.feelings | `k.feelings.feeling.looks_like` | thing | `k.faces.expression` | name | 3 | 2 |
 | k.food | `k.food.food.comes_from` | thing | `k.attributes.drawn`, `k.objects.object`, `k.scenes.thing` | name | 36 | 22 |
 | k.food | `k.food.food.made_of` | thing | `k.objects.object`, `k.scenes.thing`, `k.attributes.drawn` | name | 70 | 46 |
+| k.geo | `k.geo.country.code2` | thing | `k.city-records.country` | country_code | 249 | 249 |
 | k.layouts | `k.layouts.anchor.holds` | thing | `k.scenes.thing`, `k.objects.object` | name | 173 | 129 |
 | k.layouts | `k.layouts.anchor.on` | thing | `k.attributes.drawn`, `k.objects.object`, `k.attributes.thing` | name | 15 | 10 |
 | k.layouts | `k.layouts.joins.a` | thing | `k.attributes.drawn`, `k.attributes.thing`, `k.objects.object` | name | 143 | 81 |
@@ -377,6 +378,7 @@ whose slot has an enum is never suggested here (see the last section).
 | k.people | `k.people.role.shoulders` | thing | `k.wearables.wearable` | name | 23 | 12 |
 | k.people | `k.people.role.is_a` | kind | `k.people.kind` | name | 2 | 2 |
 | k.people | `k.people.role.kind_of` | kind | `k.people.kind` | name | 2 | 2 |
+| k.procedures | `k.procedures.arg.rel` | thing | `k.city-records.country` | country_code | 4 | 0 |
 | k.procedures | `k.procedures.binding.value` | act | `k.actions.action` | name | 1 | 1 |
 | k.procedures | `k.procedures.condition.attribute` | thing | `k.parts.name` | name | 10 | 7 |
 | k.procedures | `k.procedures.goal.value` | thing | `k.genres.genre` | name | 9 | 5 |
@@ -415,7 +417,7 @@ copied from another world (KR2: enums joined, not copied), which decides per enu
 | --- | --- | ---: | ---: | ---: | --- |
 | k.attributes | `k.attributes.aspect.shown_in` | 6 | 6 | 3 | `k.attributes.drawn`, `k.attributes.thing`, `k.objects.object` |
 | k.attributes | `k.attributes.attribute.holds` | 12 | 12 | 6 | `k.attributes.attribute` |
-| k.attributes | `k.attributes.narration.narrate` | 2 | 2 | 2 | `k.values.reply` |
+| k.attributes | `k.attributes.narration.narrate` | 2 | 2 | 0 | `k.city-records.country`, `k.values.reply` |
 | k.attributes | `k.attributes.number.sense` | 12 | 4 | 3 | `k.attributes.kind` |
 | k.attributes | `k.attributes.same.sense` | 12 | 12 | 6 | `k.attributes.kind` |
 | k.attributes | `k.attributes.thing.colour` | 12 | 12 | 11 | `k.colours.basic`, `k.colours.colour` |
@@ -424,11 +426,11 @@ copied from another world (KR2: enums joined, not copied), which decides per enu
 | k.charts | `k.charts.rule.series` | 2 | 2 | 2 | `k.expect.amount` |
 | k.colours | `k.colours.colour.tone` | 3 | 3 | 2 | `k.values.shade` |
 | k.diagrams | `k.diagrams.kind.form` | 10 | 10 | 6 | `k.diagrams.kind`, `k.expect.make` |
-| k.diagrams | `k.diagrams.kind.groups` | 2 | 2 | 2 | `k.values.reply` |
+| k.diagrams | `k.diagrams.kind.groups` | 2 | 2 | 0 | `k.city-records.country`, `k.values.reply` |
 | k.diagrams | `k.diagrams.port.side` | 4 | 4 | 4 | `k.values.position` |
 | k.expect | `k.expect.make.extent` | 5 | 1 | 1 | `k.expect.scale` |
 | k.expect | `k.expect.make.varies` | 7 | 7 | 3 | `k.attributes.attribute` |
-| k.expect | `k.expect.part.needed` | 1 | 1 | 1 | `k.values.reply` |
+| k.expect | `k.expect.part.needed` | 1 | 1 | 0 | `k.city-records.country`, `k.values.reply` |
 | k.expect | `k.expect.part.where` | 7 | 7 | 4 | `k.objects.object` |
 | k.faces | `k.faces.colour.of` | 4 | 4 | 2 | `k.body.part` |
 | k.faces | `k.faces.preset.kind` | 3 | 3 | 2 | `k.faces.preset` |
@@ -447,7 +449,7 @@ copied from another world (KR2: enums joined, not copied), which decides per enu
 | k.music | `k.music.note.letter` | 7 | 7 | 7 | `k.music.chord`, `k.music.note` |
 | k.people | `k.people.given_name.context` | 1 | 1 | 1 | `k.attributes.drawn`, `k.attributes.kind`, `k.attributes.number` |
 | k.people | `k.people.kind.age` | 4 | 4 | 2 | `k.attributes.thing`, `k.faces.preset`, `k.people.kind` |
-| k.procedures | `k.procedures.howto_step.branch` | 2 | 2 | 2 | `k.values.reply` |
+| k.procedures | `k.procedures.howto_step.branch` | 2 | 2 | 0 | `k.city-records.country`, `k.values.reply` |
 | k.scenes | `k.scenes.has.where` | 7 | 7 | 4 | `k.objects.object` |
 | k.scenes | `k.scenes.has.side` | 3 | 3 | 3 | `k.values.position` |
 | k.scenes | `k.scenes.scene.kind` | 4 | 4 | 2 | `k.scenes.scene` |
@@ -461,12 +463,13 @@ copied from another world (KR2: enums joined, not copied), which decides per enu
 | k.styles | `k.styles.fill.pattern` | 9 | 9 | 6 | `k.styles.fill` |
 | k.styles | `k.styles.frame.shape` | 3 | 3 | 2 | `k.layouts.outline`, `k.shapes.shape` |
 | k.time | `k.time.during.hemisphere` | 2 | 2 | 2 | `k.values.direction` |
+| k.time | `k.time.hour.am_pm` | 2 | 2 | 0 | `k.city-records.country` |
 | k.time | `k.time.season.next` | 4 | 4 | 4 | `k.time.season` |
 | k.time | `k.time.season_in.hemisphere` | 2 | 2 | 2 | `k.values.direction` |
 | k.values | `k.values.comparative.way` | 2 | 2 | 2 | `k.values.direction` |
 | k.values | `k.values.position.column` | 3 | 3 | 3 | `k.values.position` |
 | k.values | `k.values.position.row` | 3 | 3 | 2 | `k.values.position` |
 | k.values | `k.values.position.depth` | 2 | 2 | 2 | `k.values.position` |
-| k.values | `k.values.reply.opposite` | 2 | 2 | 2 | `k.values.reply` |
+| k.values | `k.values.reply.opposite` | 2 | 2 | 0 | `k.city-records.country`, `k.values.reply` |
 | k.values | `k.values.set_word.picks` | 8 | 8 | 5 | `k.values.set_word` |
 | k.values | `k.values.set_word.manner` | 6 | 6 | 4 | `k.values.set_word` |

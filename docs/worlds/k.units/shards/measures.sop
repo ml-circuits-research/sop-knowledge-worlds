@@ -1,4 +1,4 @@
-# k.units/shards/measures: in which unit the numbers of every knowledge world are given (k.schema-vocabulary, w.reader.en, k.geo, k.animals, k.music, k.body, k.space, k.objects, k.faces, k.drawing, k.composition2d, k.layouts, k.spatial2d, k.wearables, k.actions, k.words, k.attributes, k.commonsense, k.parts, k.people, k.scenes, k.expect, k.shapes, k.time, k.units, k.values, w.lang.en, k.motion, w.lang.ro, k.interest, k.genres, k.charts, k.styles, k.diagrams, k.story, k.procedures): 396 slots, each with its unit, with what it counts, as a place in an order, as a position in a frame, or as a plain number.
+# k.units/shards/measures: in which unit the numbers of every knowledge world are given (k.schema-vocabulary, w.reader.en, k.city-records, k.geo, k.animals, k.music, k.body, k.space, k.objects, k.faces, k.drawing, k.composition2d, k.layouts, k.spatial2d, k.wearables, k.actions, k.words, k.attributes, k.commonsense, k.parts, k.people, k.scenes, k.expect, k.shapes, k.time, k.units, k.values, w.lang.en, k.motion, w.lang.ro, k.interest, k.genres, k.charts, k.styles, k.diagrams, k.story, k.procedures): 398 slots, each with its unit, with what it counts, as a place in an order, as a position in a frame, or as a plain number.
 # sources: hand-core 1 (hand-written in this repository: tools/measures-core.mjs)
 # license: CC0-1.0
 # script: tools/measures-core.mjs
@@ -12,6 +12,8 @@
 @k.units.measure.w.reader.en.node.index k.units.measure world=w.reader.en type=node key=index ordinal=true core.source="hand-core 1"
 @k.units.measure.w.reader.en.step.at k.units.measure world=w.reader.en type=step key=at ordinal=true core.source="hand-core 1"
 @k.units.measure.w.reader.en.step.index k.units.measure world=w.reader.en type=step key=index ordinal=true core.source="hand-core 1"
+@k.units.measure.k.city-records.city.population k.units.measure world=k.city-records type=city key=population counts=person core.source="hand-core 1"
+@k.units.measure.k.city-records.city.elevation k.units.measure world=k.city-records type=city key=elevation unit=metre core.source="hand-core 1"
 @k.units.measure.k.geo.country.population k.units.measure world=k.geo type=country key=population counts=person core.source="hand-core 1"
 @k.units.measure.k.geo.country.area k.units.measure world=k.geo type=country key=area unit="square kilometre" core.source="hand-core 1"
 @k.units.measure.k.geo.country.lat k.units.measure world=k.geo type=country key=lat unit=degree core.source="hand-core 1"

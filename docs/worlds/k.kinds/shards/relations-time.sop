@@ -22,7 +22,7 @@
 @k.kinds.relation.k.time.during.derived k.kinds.relation type=k.time.during key=derived subject=during object=boolean found=schema core.source="hand-core 1"
 @k.kinds.relation.k.time.hour.n k.kinds.relation type=k.time.hour key=n subject=hour subject_sense=time object=number found=schema core.source="hand-core 1"
 @k.kinds.relation.k.time.hour.hour12 k.kinds.relation type=k.time.hour key=hour12 subject=hour subject_sense=time object=number found=schema core.source="hand-core 1"
-@k.kinds.relation.k.time.hour.am_pm k.kinds.relation type=k.time.hour key=am_pm subject=hour subject_sense=time object=value found=schema core.source="hand-core 1"
+@k.kinds.relation.k.time.hour.am_pm k.kinds.relation type=k.time.hour key=am_pm subject=hour subject_sense=time object=value object_type=k.city-records.country found=value core.source="hand-core 1"
 @k.kinds.relation.k.time.hour.part k.kinds.relation type=k.time.hour key=part subject=hour subject_sense=time object=time object_type=k.time.part_of_day object_sense=time found=declared object_by=name core.source="hand-core 1"
 @k.kinds.relation.k.time.hour.cycle k.kinds.relation type=k.time.hour key=cycle subject=hour subject_sense=time object=time object_type=k.time.cycle found=declared object_by=name core.source="hand-core 1"
 @k.kinds.relation.k.time.hour.next k.kinds.relation type=k.time.hour key=next subject=hour subject_sense=time object=time object_type=k.time.hour object_sense=time found=value core.source="hand-core 1"

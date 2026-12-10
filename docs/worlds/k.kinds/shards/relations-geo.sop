@@ -12,7 +12,7 @@
 @k.kinds.relation.k.geo.continent.area_about k.kinds.relation type=k.geo.continent key=area_about subject=continent subject_sense=place object=amount found=schema core.source="hand-core 1"
 @k.kinds.relation.k.geo.continent.named k.kinds.relation type=k.geo.continent key=named subject=continent subject_sense=place object=value found=schema core.source="hand-core 1"
 @k.kinds.relation.k.geo.country.code k.kinds.relation type=k.geo.country key=code subject=country subject_sense=place object=word found=value core.source="hand-core 1"
-@k.kinds.relation.k.geo.country.code2 k.kinds.relation type=k.geo.country key=code2 subject=country subject_sense=place object=word found=value core.source="hand-core 1"
+@k.kinds.relation.k.geo.country.code2 k.kinds.relation type=k.geo.country key=code2 subject=country subject_sense=place object=thing object_type=k.city-records.country found=value core.source="hand-core 1"
 @k.kinds.relation.k.geo.country.language k.kinds.relation type=k.geo.country key=language subject=country subject_sense=place object=word found=value core.source="hand-core 1"
 @k.kinds.relation.k.geo.country.formal k.kinds.relation type=k.geo.country key=formal subject=country subject_sense=place object=text found=schema core.source="hand-core 1"
 @k.kinds.relation.k.geo.country.capital k.kinds.relation type=k.geo.country key=capital subject=country subject_sense=place object=place object_type=k.geo.city object_sense=place found=declared object_by=name core.source="hand-core 1"

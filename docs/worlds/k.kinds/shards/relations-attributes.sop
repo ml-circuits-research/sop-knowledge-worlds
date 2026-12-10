@@ -24,7 +24,7 @@
 @k.kinds.relation.k.attributes.kind.attribute k.kinds.relation type=k.attributes.kind key=attribute subject=kind object=thing object_type=k.attributes.attribute found=declared object_by=name core.source="hand-core 1"
 @k.kinds.relation.k.attributes.narration.type k.kinds.relation type=k.attributes.narration key=type subject=narration object=word found=value core.source="hand-core 1"
 @k.kinds.relation.k.attributes.narration.key k.kinds.relation type=k.attributes.narration key=key subject=narration object=word object_type=k.words.sense found=value core.source="hand-core 1"
-@k.kinds.relation.k.attributes.narration.narrate k.kinds.relation type=k.attributes.narration key=narrate subject=narration object=value object_type=k.values.reply found=value core.source="hand-core 1"
+@k.kinds.relation.k.attributes.narration.narrate k.kinds.relation type=k.attributes.narration key=narrate subject=narration object=value object_type=k.city-records.country object_type=k.values.reply found=value core.source="hand-core 1"
 @k.kinds.relation.k.attributes.narration.salience k.kinds.relation type=k.attributes.narration key=salience subject=narration object=number found=schema core.source="hand-core 1"
 @k.kinds.relation.k.attributes.narration.form k.kinds.relation type=k.attributes.narration key=form subject=narration object=value found=schema core.source="hand-core 1"
 @k.kinds.relation.k.attributes.narration.basis k.kinds.relation type=k.attributes.narration key=basis subject=narration object=value found=schema core.source="hand-core 1"

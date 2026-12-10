@@ -2237,6 +2237,7 @@
   "k.actions/schema.sop",
   "k.attributes/schema.sop",
   "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.attributes/shards/typical",
   "k.body/schema.sop",
   "k.charts/schema.sop",
@@ -2851,6 +2852,7 @@
   "k.words/shards/frequency-a"
  ],
  "ad": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/ad",
   "k.words/shards/frequency-a"
  ],
@@ -3283,6 +3285,22 @@
  "adlai stevenson ii": [
   "k.biographies/shards/people-a-01"
  ],
+ "admin1_code_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
+ ],
+ "admin2_code_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
+ ],
+ "admin3_code_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
+ ],
+ "admin4_code_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
+ ],
  "administer": [
   "k.words/shards/ad",
   "k.words/shards/frequency-a"
@@ -3692,6 +3710,9 @@
  "adán": [
   "k.people/shards/given-names-a"
  ],
+ "ae": [
+  "k.city-records/shards/countries-001"
+ ],
  "aed": [
   "k.units/shards/currencies"
  ],
@@ -3762,6 +3783,7 @@
   "k.words/shards/frequency-a"
  ],
  "af": [
+  "k.city-records/shards/countries-001",
   "k.objects/shards/noto-sky-weather-05"
  ],
  "afanasy": [
@@ -3978,6 +4000,7 @@
   "k.words/shards/frequency-a"
  ],
  "ag": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/ag",
   "k.words/shards/frequency-a"
  ],
@@ -4282,6 +4305,7 @@
   "k.geo/shards/psys2-cities-asia"
  ],
  "ai": [
+  "k.city-records/shards/countries-001",
   "k.people/shards/given-names-a",
   "k.words/shards/ai",
   "k.words/shards/frequency-a"
@@ -4669,6 +4693,7 @@
   "k.geo/shards/islands-north-america"
  ],
  "al": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/al",
   "k.words/shards/frequency-a"
  ],
@@ -6578,6 +6603,10 @@
   "k.words/shards/al",
   "k.words/shards/frequency-a"
  ],
+ "alternate_names_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
+ ],
  "alternating": [
   "k.values/shards/sets"
  ],
@@ -6677,6 +6706,7 @@
   "k.geo/shards/psys2-cities-asia"
  ],
  "am": [
+  "k.city-records/shards/countries-001",
   "k.music/shards/chords",
   "k.time/schema.sop",
   "k.words/shards/am",
@@ -7615,6 +7645,7 @@
   "k.biographies/shards/people-a-03"
  ],
  "an": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/an",
   "k.words/shards/frequency-a",
   "w.lang.en/shards/closed-classes",
@@ -9891,6 +9922,9 @@
  "anđelko": [
   "k.people/shards/given-names-a"
  ],
+ "ao": [
+  "k.city-records/shards/countries-001"
+ ],
  "aoa": [
   "k.units/shards/currencies"
  ],
@@ -10324,6 +10358,9 @@
  "apure": [
   "k.geo/shards/south-america"
  ],
+ "aq": [
+  "k.city-records/shards/countries-001"
+ ],
  "aqua": [
   "k.attributes/shards/same-a",
   "k.colours/shards/colours",
@@ -10390,6 +10427,7 @@
   "k.geo/shards/islands-north-america"
  ],
  "ar": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/ar",
   "k.words/shards/frequency-a"
  ],
@@ -10707,6 +10745,10 @@
   "k.attributes/shards/typical",
   "k.kinds/shards/relations-geo",
   "k.units/shards/measures"
+ ],
+ "area_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
  ],
  "arecibo": [
   "k.geo/shards/north-america"
@@ -11721,6 +11763,7 @@
   "k.actions/shards/verbs-change",
   "k.actions/shards/verbs-save",
   "k.attributes/shards/narration",
+  "k.city-records/shards/countries-001",
   "k.kinds/schema.sop",
   "k.words/shards/as",
   "k.words/shards/frequency-a",
@@ -11792,6 +11835,10 @@
  ],
  "ascension": [
   "k.objects/shards/noto-animal-bird-03"
+ ],
+ "ascii_name_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
  ],
  "asgard": [
   "k.words/shards/as",
@@ -12461,6 +12508,7 @@
   "k.attributes/shards/attributes",
   "k.attributes/shards/narration",
   "k.attributes/shards/typical",
+  "k.city-records/shards/countries-001",
   "k.commonsense/schema.sop",
   "k.kinds/shards/relations-commonsense",
   "k.procedures/shards/tasks",
@@ -12887,6 +12935,7 @@
   "k.geo/shards/islands-north-america"
  ],
  "au": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/au",
   "k.words/shards/frequency-a"
  ],
@@ -13543,6 +13592,9 @@
  "avtandil": [
   "k.people/shards/given-names-a"
  ],
+ "aw": [
+  "k.city-records/shards/countries-001"
+ ],
  "await": [
   "k.words/shards/aw",
   "k.words/shards/frequency-a"
@@ -13627,6 +13679,7 @@
   "k.words/shards/frequency-a"
  ],
  "ax": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/ax",
   "k.words/shards/frequency-a",
   "k.objects/shards/noto-tool-01"
@@ -13780,6 +13833,9 @@
  ],
  "ayşe": [
   "k.people/shards/given-names-a"
+ ],
+ "az": [
+  "k.city-records/shards/countries-001"
  ],
  "az zarqa": [
   "k.geo/shards/asia"
@@ -14894,6 +14950,7 @@
  ],
  "ba": [
   "k.attributes/shards/same-b",
+  "k.city-records/shards/countries-001",
   "k.geo/shards/asia",
   "k.words/shards/ba",
   "k.words/shards/frequency-b"
@@ -16162,6 +16219,7 @@
  ],
  "band": [
   "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.faces/shards/plain-hair-back",
   "k.faces/shards/plain-hat",
   "k.kinds/shards/part_of",
@@ -17687,6 +17745,7 @@
   "k.geo/shards/psys2-cities-asia"
  ],
  "bb": [
+  "k.city-records/shards/countries-001",
   "k.music/shards/chords",
   "k.music/shards/notes",
   "k.words/shards/bb",
@@ -17930,6 +17989,9 @@
  "bbsus4": [
   "k.music/shards/chords"
  ],
+ "bd": [
+  "k.city-records/shards/countries-001"
+ ],
  "bday": [
   "k.objects/shards/noto-food-sweet-01"
  ],
@@ -17943,6 +18005,7 @@
   "k.units/shards/currencies"
  ],
  "be": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/be",
   "k.words/shards/frequency-b",
   "w.lang.en/shards/closed-classes",
@@ -20020,6 +20083,15 @@
  "beáta": [
   "k.people/shards/given-names-b"
  ],
+ "bf": [
+  "k.city-records/shards/countries-001"
+ ],
+ "bg": [
+  "k.city-records/shards/countries-001"
+ ],
+ "bh": [
+  "k.city-records/shards/countries-001"
+ ],
  "bharat": [
   "k.geo/shards/aliases"
  ],
@@ -20066,6 +20138,7 @@
   "k.geo/shards/psys2-countries"
  ],
  "bi": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/bi",
   "k.words/shards/frequency-b"
  ],
@@ -21092,6 +21165,9 @@
   "k.words/shards/bi",
   "k.words/shards/frequency-b"
  ],
+ "bj": [
+  "k.city-records/shards/countries-001"
+ ],
  "bjarne": [
   "k.people/shards/given-names-b"
  ],
@@ -21121,6 +21197,9 @@
  ],
  "bjørnstjerne bjørnson": [
   "k.biographies/shards/people-b-01"
+ ],
+ "bl": [
+  "k.city-records/shards/countries-001"
  ],
  "black": [
   "k.attributes/shards/same-b",
@@ -22039,6 +22118,7 @@
   "k.scenes/shards/things-b"
  ],
  "bm": [
+  "k.city-records/shards/countries-001",
   "k.music/shards/chords"
  ],
  "bm7": [
@@ -22057,10 +22137,14 @@
  "bmi": [
   "k.objects/shards/openmoji-healthcare-04"
  ],
+ "bn": [
+  "k.city-records/shards/countries-001"
+ ],
  "bnd": [
   "k.units/shards/currencies"
  ],
  "bo": [
+  "k.city-records/shards/countries-001",
   "k.geo/shards/africa"
  ],
  "bo diddley": [
@@ -22500,7 +22584,7 @@
   "k.wearables/schema.sop"
  ],
  "body_part": [
-  "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.kinds/shards/relations-wearables"
  ],
  "bodyguard": [
@@ -24129,7 +24213,11 @@
  "božidar": [
   "k.people/shards/given-names-b"
  ],
+ "bq": [
+  "k.city-records/shards/countries-001"
+ ],
  "br": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/br",
   "k.words/shards/frequency-b"
  ],
@@ -25707,6 +25795,9 @@
  "brăila": [
   "k.geo/shards/psys2-cities-europe"
  ],
+ "bs": [
+  "k.city-records/shards/countries-001"
+ ],
  "bsd": [
   "k.units/shards/currencies",
   "k.units/shards/currency-words"
@@ -25716,6 +25807,9 @@
  ],
  "bsus4": [
   "k.music/shards/chords"
+ ],
+ "bt": [
+  "k.city-records/shards/countries-001"
  ],
  "btn": [
   "k.units/shards/currencies"
@@ -27234,6 +27328,12 @@
  "buzău": [
   "k.geo/shards/psys2-cities-europe"
  ],
+ "bv": [
+  "k.city-records/shards/countries-001"
+ ],
+ "bw": [
+  "k.city-records/shards/countries-001"
+ ],
  "bwp": [
   "k.units/shards/currencies"
  ],
@@ -27241,6 +27341,7 @@
   "k.actions/shards/verbs-change",
   "k.attributes/schema.sop",
   "k.attributes/shards/narration",
+  "k.city-records/shards/countries-001",
   "k.diagrams/schema.sop",
   "k.kinds/schema.sop",
   "k.kinds/shards/relations-attributes",
@@ -27317,8 +27418,12 @@
  "bytes": [
   "k.attributes/shards/narration",
   "k.kinds/shards/relations-biographies",
+  "k.kinds/shards/relations-city-records",
   "k.kinds/shards/relations-schema-vocabulary",
   "k.units/shards/measures"
+ ],
+ "bz": [
+  "k.city-records/shards/countries-001"
  ],
  "bzd": [
   "k.units/shards/currencies",
@@ -28555,6 +28660,7 @@
  ],
  "ca": [
   "k.attributes/shards/same-c",
+  "k.city-records/shards/countries-001",
   "k.geo/shards/asia",
   "k.words/shards/ca",
   "k.words/shards/frequency-c"
@@ -30114,6 +30220,10 @@
   "k.attributes/shards/narration",
   "k.attributes/shards/typical",
   "k.kinds/shards/relations-geo"
+ ],
+ "capital_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
  ],
  "capitalism": [
   "k.words/shards/ca",
@@ -32050,6 +32160,7 @@
   "k.music/shards/notes"
  ],
  "cc": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/cc",
   "k.words/shards/frequency-c"
  ],
@@ -32061,6 +32172,7 @@
   "k.scenes/shards/things-c"
  ],
  "cd": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/cd",
   "k.words/shards/frequency-c",
   "k.objects/shards/noto-computer-02"
@@ -32704,6 +32816,15 @@
  ],
  "ceyhan": [
   "k.geo/shards/asia"
+ ],
+ "cf": [
+  "k.city-records/shards/countries-001"
+ ],
+ "cg": [
+  "k.city-records/shards/countries-001"
+ ],
+ "ch": [
+  "k.city-records/shards/countries-001"
  ],
  "cha": [
   "k.objects/shards/noto-musical-instrument-02"
@@ -35937,6 +36058,7 @@
   "k.geo/shards/islands-oceania"
  ],
  "ci": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/ci",
   "k.words/shards/frequency-c"
  ],
@@ -36306,7 +36428,11 @@
   "k.words/shards/ci",
   "k.words/shards/frequency-c"
  ],
+ "ck": [
+  "k.city-records/shards/countries-001"
+ ],
  "cl": [
+  "k.city-records/shards/countries-001",
   "k.units/shards/core"
  ],
  "clack": [
@@ -37668,6 +37794,7 @@
   "k.biographies/shards/people-c-01"
  ],
  "cm": [
+  "k.city-records/shards/countries-001",
   "k.music/shards/chords",
   "k.units/shards/core",
   "k.words/shards/cm",
@@ -37688,6 +37815,9 @@
  "cmaj7": [
   "k.music/shards/chords"
  ],
+ "cn": [
+  "k.city-records/shards/countries-001"
+ ],
  "cnidarian": [
   "k.animals/shards/classes",
   "k.kinds/shards/kind"
@@ -37697,6 +37827,7 @@
   "k.units/shards/currency-words"
  ],
  "co": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/co-1",
   "k.words/shards/frequency-c"
  ],
@@ -40474,6 +40605,10 @@
   "k.attributes/shards/narration",
   "k.kinds/shards/relations-biographies"
  ],
+ "continent_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
+ ],
  "continents": [
   "k.geo/schema.sop"
  ],
@@ -41762,6 +41897,7 @@
   "k.charts/shards/categories",
   "k.diagrams/shards/diagrams",
   "k.geo/schema.sop",
+  "k.kinds/shards/relations-city-records",
   "k.kinds/shards/relations-geo",
   "k.kinds/shards/relations-units",
   "k.units/schema.sop",
@@ -41779,6 +41915,7 @@
  ],
  "country_code": [
   "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records",
   "k.kinds/shards/relations-time"
  ],
  "countryside": [
@@ -42000,6 +42137,7 @@
  "covers": [
   "k.attributes/schema.sop",
   "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.kinds/shards/relations-attributes",
   "k.kinds/shards/relations-wearables",
   "k.wearables/schema.sop"
@@ -42135,6 +42273,9 @@
  "cpr": [
   "k.words/shards/cp",
   "k.words/shards/frequency-c"
+ ],
+ "cr": [
+  "k.city-records/shards/countries-001"
  ],
  "crab": [
   "k.animals/shards/invertebrates",
@@ -43396,6 +43537,9 @@
  "crêt de la neige": [
   "k.geo/shards/europe"
  ],
+ "cs": [
+  "k.city-records/shards/countries-001"
+ ],
  "csaba": [
   "k.people/shards/given-names-c"
  ],
@@ -43428,6 +43572,9 @@
  ],
  "ctesibius of alexandria": [
   "k.biographies/shards/people-c-02"
+ ],
+ "cu": [
+  "k.city-records/shards/countries-001"
  ],
  "cuando": [
   "k.geo/shards/africa"
@@ -43926,6 +44073,14 @@
   "k.objects/shards/noto-money-01",
   "k.objects/shards/noto-money-02"
  ],
+ "currency_code_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
+ ],
+ "currency_name_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
+ ],
  "current": [
   "k.layouts/shards/terrain",
   "k.words/shards/cu",
@@ -44281,8 +44436,20 @@
  "cuyuni": [
   "k.geo/shards/south-america"
  ],
+ "cv": [
+  "k.city-records/shards/countries-001"
+ ],
  "cve": [
   "k.units/shards/currencies"
+ ],
+ "cw": [
+  "k.city-records/shards/countries-001"
+ ],
+ "cx": [
+  "k.city-records/shards/countries-001"
+ ],
+ "cy": [
+  "k.city-records/shards/countries-001"
  ],
  "cyan": [
   "k.colours/shards/colours",
@@ -44439,6 +44606,9 @@
  ],
  "cyrus vance": [
   "k.biographies/shards/people-c-01"
+ ],
+ "cz": [
+  "k.city-records/shards/countries-001"
  ],
  "czech": [
   "k.words/shards/cz",
@@ -47756,6 +47926,7 @@
   "k.music/shards/chords"
  ],
  "de": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/de",
   "k.words/shards/frequency-d",
   "k.objects/shards/noto-game-02"
@@ -48554,6 +48725,10 @@
  ],
  "dem. rep. korea": [
   "k.geo/shards/asia"
+ ],
+ "dem_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
  ],
  "demand": [
   "k.words/shards/de",
@@ -49926,6 +50101,7 @@
  "digest": [
   "k.attributes/shards/narration",
   "k.kinds/shards/relations-biographies",
+  "k.kinds/shards/relations-city-records",
   "k.kinds/shards/relations-schema-vocabulary",
   "k.words/shards/di",
   "k.words/shards/frequency-d"
@@ -51033,6 +51209,7 @@
   "k.geo/shards/asia"
  ],
  "dj": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/dj",
   "k.words/shards/frequency-d"
  ],
@@ -51088,6 +51265,7 @@
   "k.geo/shards/africa"
  ],
  "dk": [
+  "k.city-records/shards/countries-001",
   "k.values/shards/psys2"
  ],
  "dkk": [
@@ -51098,6 +51276,7 @@
   "k.units/shards/core"
  ],
  "dm": [
+  "k.city-records/shards/countries-001",
   "k.music/shards/chords",
   "k.units/shards/core"
  ],
@@ -51170,6 +51349,7 @@
   "k.animals/schema.sop",
   "k.attributes/schema.sop",
   "k.body/schema.sop",
+  "k.city-records/shards/countries-001",
   "k.commonsense/schema.sop",
   "k.people/schema.sop",
   "k.scenes/schema.sop",
@@ -52667,6 +52847,7 @@
   "k.animals/schema.sop",
   "k.attributes/shards/aspects",
   "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.body/schema.sop",
   "k.food/schema.sop",
   "k.kinds/shards/relations-animals",
@@ -53855,6 +54036,9 @@
  "dynasty": [
   "k.words/shards/dy",
   "k.words/shards/frequency-d"
+ ],
+ "dz": [
+  "k.city-records/shards/countries-001"
  ],
  "dzd": [
   "k.units/shards/currencies"
@@ -55718,6 +55902,9 @@
  "ebute ikorodu": [
   "k.geo/shards/psys2-cities-africa"
  ],
+ "ec": [
+  "k.city-records/shards/countries-001"
+ ],
  "ecatepec de morelos": [
   "k.geo/shards/psys2-cities-north-america"
  ],
@@ -56378,6 +56565,7 @@
   "k.people/shards/given-names-e"
  ],
  "ee": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/ee",
   "k.words/shards/frequency-e"
  ],
@@ -56459,6 +56647,9 @@
  ],
  "efraim": [
   "k.people/shards/given-names-e"
+ ],
+ "eg": [
+  "k.city-records/shards/countries-001"
  ],
  "egas moniz": [
   "k.biographies/shards/people-e-02"
@@ -56655,6 +56846,7 @@
   "k.words/shards/frequency-e"
  ],
  "eh": [
+  "k.city-records/shards/countries-001",
   "w.lang.en/shards/fn"
  ],
  "ehud barak": [
@@ -57253,9 +57445,14 @@
   "k.attributes/shards/ranges",
   "k.attributes/shards/typical",
   "k.geo/schema.sop",
+  "k.kinds/shards/relations-city-records",
   "k.kinds/shards/relations-geo",
   "k.units/shards/measures",
   "k.objects/shards/openmoji-travel-places-02"
+ ],
+ "elevation_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
  ],
  "elevator": [
   "k.attributes/shards/drawn-noto",
@@ -58913,7 +59110,12 @@
   "k.words/shards/eq",
   "k.words/shards/frequency-e"
  ],
+ "equivalent_fips_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
+ ],
  "er": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/er",
   "k.words/shards/frequency-e",
   "w.lang.en/shards/closed-classes",
@@ -59363,6 +59565,7 @@
   "k.people/shards/given-names-e"
  ],
  "es": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/es",
   "k.words/shards/frequency-e"
  ],
@@ -59581,6 +59784,9 @@
   "k.geo/shards/africa-borders",
   "k.geo/shards/derived",
   "k.geo/shards/psys2-countries"
+ ],
+ "et": [
+  "k.city-records/shards/countries-001"
  ],
  "eta": [
   "k.words/shards/et",
@@ -62274,6 +62480,7 @@
  "face": [
   "k.attributes/shards/aspects",
   "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.attributes/shards/same-f",
   "k.body/shards/core",
   "k.expect/shards/hand",
@@ -62342,7 +62549,7 @@
   "w.face/schema.sop"
  ],
  "face_slot": [
-  "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.kinds/shards/relations-wearables"
  ],
  "faces": [
@@ -63364,6 +63571,14 @@
  "feature scale": [
   "k.faces/schema.sop"
  ],
+ "feature_class_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
+ ],
+ "feature_code_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
+ ],
  "features": [
   "k.attributes/schema.sop"
  ],
@@ -64124,6 +64339,9 @@
   "k.words/shards/frequency-f",
   "w.lang.en/shards/core-plurals"
  ],
+ "fi": [
+  "k.city-records/shards/countries-001"
+ ],
  "fianarantsoa": [
   "k.geo/shards/africa"
  ],
@@ -64386,7 +64604,7 @@
   "k.food/shards/fruit"
  ],
  "figure": [
-  "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.faces/shards/figure-poses",
   "k.faces/shards/figure-slots",
   "k.kinds/shards/relations-wearables",
@@ -64397,7 +64615,7 @@
   "w.diagram/schema.sop"
  ],
  "figure_slot": [
-  "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.kinds/shards/relations-wearables"
  ],
  "figured": [
@@ -64938,6 +65156,10 @@
  ],
  "fiorella": [
   "k.people/shards/given-names-f"
+ ],
+ "fips_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
  ],
  "fir": [
   "k.words/shards/fi",
@@ -65547,9 +65769,15 @@
   "k.words/shards/fi",
   "k.words/shards/frequency-f"
  ],
+ "fj": [
+  "k.city-records/shards/countries-001"
+ ],
  "fjd": [
   "k.units/shards/currencies",
   "k.units/shards/currency-words"
+ ],
+ "fk": [
+  "k.city-records/shards/countries-001"
  ],
  "fkp": [
   "k.units/shards/currencies"
@@ -66514,6 +66742,7 @@
   "k.biographies/shards/people-f-02"
  ],
  "fm": [
+  "k.city-records/shards/countries-001",
   "k.music/shards/chords",
   "k.words/shards/fm",
   "k.words/shards/frequency-f"
@@ -66528,6 +66757,7 @@
   "k.music/shards/chords"
  ],
  "fo": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/fo",
   "k.words/shards/frequency-f"
  ],
@@ -67678,6 +67908,7 @@
   "k.objects/shards/openmoji-gardening-01"
  ],
  "fr": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/fr",
   "k.words/shards/frequency-f"
  ],
@@ -71430,6 +71661,7 @@
   "k.music/shards/chords"
  ],
  "ga": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-g",
   "k.words/shards/ga"
  ],
@@ -72471,6 +72703,7 @@
   "k.biographies/shards/people-g-02"
  ],
  "gb": [
+  "k.city-records/shards/countries-001",
   "k.music/shards/chords",
   "k.music/shards/notes"
  ],
@@ -72694,6 +72927,9 @@
  "gbsus4": [
   "k.music/shards/chords"
  ],
+ "gd": [
+  "k.city-records/shards/countries-001"
+ ],
  "gdańsk": [
   "k.geo/shards/europe"
  ],
@@ -72704,6 +72940,7 @@
   "k.music/shards/chords"
  ],
  "ge": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-g",
   "k.words/shards/ge"
  ],
@@ -73132,6 +73369,10 @@
   "k.spatial2d/schema.sop",
   "k.words/shards/frequency-g",
   "k.words/shards/ge"
+ ],
+ "geoname_id": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
  ],
  "georg": [
   "k.people/shards/given-names-g"
@@ -73821,6 +74062,15 @@
  "geziret el-dahab": [
   "k.geo/shards/islands-africa"
  ],
+ "gf": [
+  "k.city-records/shards/countries-001"
+ ],
+ "gg": [
+  "k.city-records/shards/countries-001"
+ ],
+ "gh": [
+  "k.city-records/shards/countries-001"
+ ],
  "ghana": [
   "k.geo/shards/africa",
   "k.geo/shards/africa-borders",
@@ -73889,6 +74139,7 @@
   "k.geo/shards/psys2-cities-asia"
  ],
  "gi": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-g",
   "k.words/shards/gi"
  ],
@@ -74638,6 +74889,9 @@
  "gjorgje ivanov": [
   "k.biographies/shards/people-g-02"
  ],
+ "gl": [
+  "k.city-records/shards/countries-001"
+ ],
  "glacier": [
   "k.attributes/shards/drawn-hand",
   "k.attributes/shards/same-g",
@@ -74980,6 +75234,7 @@
   "k.actions/schema.sop",
   "k.attributes/shards/aspects",
   "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.kinds/shards/relations-actions",
   "k.kinds/shards/relations-parts",
   "k.kinds/shards/relations-words",
@@ -75086,6 +75341,7 @@
   "k.biographies/shards/people-g-01"
  ],
  "gm": [
+  "k.city-records/shards/countries-001",
   "k.music/shards/chords",
   "k.words/shards/frequency-g",
   "k.words/shards/gm"
@@ -75101,6 +75357,9 @@
  ],
  "gmd": [
   "k.units/shards/currencies"
+ ],
+ "gn": [
+  "k.city-records/shards/countries-001"
  ],
  "gnaeus naevius": [
   "k.biographies/shards/people-g-02"
@@ -75910,6 +76169,9 @@
  "gozo": [
   "k.geo/shards/islands-europe"
  ],
+ "gp": [
+  "k.city-records/shards/countries-001"
+ ],
  "gps": [
   "k.attributes/shards/drawn-openmoji",
   "k.attributes/shards/same-g",
@@ -75918,6 +76180,12 @@
   "k.scenes/shards/things-g",
   "k.words/shards/frequency-g",
   "k.words/shards/gp"
+ ],
+ "gq": [
+  "k.city-records/shards/countries-001"
+ ],
+ "gr": [
+  "k.city-records/shards/countries-001"
  ],
  "grab": [
   "k.actions/shards/actions-hands",
@@ -77631,11 +77899,17 @@
  "grégory lemarchal": [
   "k.biographies/shards/people-g-02"
  ],
+ "gs": [
+  "k.city-records/shards/countries-001"
+ ],
  "gsus2": [
   "k.music/shards/chords"
  ],
  "gsus4": [
   "k.music/shards/chords"
+ ],
+ "gt": [
+  "k.city-records/shards/countries-001"
  ],
  "gta lv": [
   "k.geo/shards/europe"
@@ -77644,6 +77918,7 @@
   "k.units/shards/currencies"
  ],
  "gu": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-g",
   "k.words/shards/gu"
  ],
@@ -78455,6 +78730,9 @@
  "guðrún": [
   "k.people/shards/given-names-g"
  ],
+ "gw": [
+  "k.city-records/shards/countries-001"
+ ],
  "gwalior": [
   "k.geo/shards/psys2-cities-asia"
  ],
@@ -78481,6 +78759,9 @@
  ],
  "gwyneth paltrow": [
   "k.biographies/shards/people-g-01"
+ ],
+ "gy": [
+  "k.city-records/shards/countries-001"
  ],
  "gyala peri": [
   "k.geo/shards/asia"
@@ -78997,6 +79278,7 @@
  ],
  "h": [
   "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.composition2d/schema.sop",
   "k.drawing/schema.sop",
   "k.faces/schema.sop",
@@ -83997,6 +84279,9 @@
  "hjalmar schacht": [
   "k.biographies/shards/people-h-01"
  ],
+ "hk": [
+  "k.city-records/shards/countries-001"
+ ],
  "hkakabo razi": [
   "k.geo/shards/asia"
  ],
@@ -84008,6 +84293,7 @@
   "k.geo/shards/africa"
  ],
  "hm": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-h",
   "k.words/shards/hm",
   "w.lang.en/shards/closed-classes",
@@ -84016,6 +84302,9 @@
  "hmm": [
   "w.lang.en/shards/closed-classes",
   "w.lang.en/shards/fn"
+ ],
+ "hn": [
+  "k.city-records/shards/countries-001"
  ],
  "hnl": [
   "k.units/shards/currencies"
@@ -85891,6 +86180,7 @@
   "k.words/shards/hq"
  ],
  "hr": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-h",
   "k.words/shards/hr"
  ],
@@ -85912,8 +86202,14 @@
  "hrvoje": [
   "k.people/shards/given-names-h"
  ],
+ "ht": [
+  "k.city-records/shards/countries-001"
+ ],
  "htg": [
   "k.units/shards/currencies"
+ ],
+ "hu": [
+  "k.city-records/shards/countries-001"
  ],
  "hu jia": [
   "k.biographies/shards/people-h-02"
@@ -87110,6 +87406,7 @@
   "w.drawing/schema.sop"
  ],
  "id": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-i",
   "k.words/shards/id",
   "w.diagram/schema.sop",
@@ -87221,6 +87518,9 @@
  ],
  "ids": [
   "w.request/schema.sop"
+ ],
+ "ie": [
+  "k.city-records/shards/countries-001"
  ],
  "ied": [
   "k.kinds/shards/part_of-wordnet-2",
@@ -87438,6 +87738,7 @@
   "k.biographies/shards/people-i-01"
  ],
  "il": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-i",
   "k.words/shards/il"
  ],
@@ -87585,6 +87886,9 @@
  ],
  "ilyas": [
   "k.people/shards/given-names-i"
+ ],
+ "im": [
+  "k.city-records/shards/countries-001"
  ],
  "imad": [
   "k.people/shards/given-names-i"
@@ -87859,6 +88163,7 @@
   "k.attributes/schema.sop",
   "k.attributes/shards/aspects",
   "k.attributes/shards/narration",
+  "k.city-records/shards/countries-001",
   "k.commonsense/schema.sop",
   "k.kinds/shards/relations-attributes",
   "k.kinds/shards/relations-commonsense",
@@ -88916,7 +89221,7 @@
   "k.words/schema.sop"
  ],
  "instance_of": [
-  "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.kinds/shards/relations-words"
  ],
  "instant": [
@@ -89464,6 +89769,7 @@
  ],
  "io": [
   "k.attributes/shards/same-i",
+  "k.city-records/shards/countries-001",
   "k.kinds/shards/kind",
   "k.kinds/shards/wordnet-1",
   "k.space/shards/solar-system",
@@ -89543,12 +89849,16 @@
   "k.geo/shards/psys2-cities-asia"
  ],
  "iq": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-i",
   "k.words/shards/iq",
   "k.objects/shards/openmoji-healthcare-03"
  ],
  "iqd": [
   "k.units/shards/currencies"
+ ],
+ "ir": [
+  "k.city-records/shards/countries-001"
  ],
  "ira": [
   "k.people/shards/given-names-i",
@@ -89785,6 +90095,7 @@
  "is": [
   "k.attributes/shards/aspects",
   "k.attributes/shards/narration",
+  "k.city-records/shards/countries-001",
   "k.kinds/shards/relations-people",
   "k.kinds/shards/relations-time",
   "k.people/schema.sop",
@@ -89801,6 +90112,7 @@
  "is_a": [
   "k.attributes/shards/aspects",
   "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.diagrams/shards/diagrams",
   "k.kinds/shards/relations-commonsense",
   "k.kinds/shards/relations-kinds",
@@ -90173,8 +90485,16 @@
  "isnt": [
   "w.lang.en/shards/closed-classes"
  ],
+ "iso3_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
+ ],
  "iso5807": [
   "k.diagrams/shards/diagrams"
+ ],
+ "iso_numeric_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
  ],
  "isocrates": [
   "k.biographies/shards/people-i-01"
@@ -90233,6 +90553,7 @@
   "k.biographies/shards/people-i-01"
  ],
  "it": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-i",
   "k.words/shards/it",
   "w.lang.en/shards/closed-classes",
@@ -92104,6 +92425,9 @@
  "jbel toubkal": [
   "k.geo/shards/africa"
  ],
+ "je": [
+  "k.city-records/shards/countries-001"
+ ],
  "jealous": [
   "k.feelings/shards/feelings",
   "k.words/shards/frequency-j",
@@ -93318,11 +93642,15 @@
  "jiří paroubek": [
   "k.biographies/shards/people-j-03"
  ],
+ "jm": [
+  "k.city-records/shards/countries-001"
+ ],
  "jmd": [
   "k.units/shards/currencies",
   "k.units/shards/currency-words"
  ],
  "jo": [
+  "k.city-records/shards/countries-001",
   "k.people/shards/given-names-j"
  ],
  "jo nesbø": [
@@ -95262,6 +95590,9 @@
  "joão pessoa": [
   "k.geo/shards/psys2-cities-south-america"
  ],
+ "jp": [
+  "k.city-records/shards/countries-001"
+ ],
  "jpy": [
   "k.units/shards/currencies",
   "k.units/shards/currency-words"
@@ -96367,6 +96698,21 @@
   "k.attributes/shards/narration",
   "k.kinds/shards/relations-charts"
  ],
+ "k.city-records": [
+  "k.units/shards/measures"
+ ],
+ "k.city-records.asset": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
+ ],
+ "k.city-records.city": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
+ ],
+ "k.city-records.country": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
+ ],
  "k.colours.basic": [
   "k.attributes/shards/narration",
   "k.kinds/shards/relations-colours"
@@ -97411,7 +97757,7 @@
   "k.kinds/shards/relations-values"
  ],
  "k.values.fill": [
-  "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.kinds/shards/relations-values"
  ],
  "k.values.position": [
@@ -97419,7 +97765,7 @@
   "k.kinds/shards/relations-values"
  ],
  "k.values.reply": [
-  "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.kinds/shards/relations-values"
  ],
  "k.values.scale": [
@@ -97431,7 +97777,7 @@
   "k.kinds/shards/relations-values"
  ],
  "k.values.shade": [
-  "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.kinds/shards/relations-values"
  ],
  "k.values.step": [
@@ -97442,23 +97788,23 @@
   "k.units/shards/measures"
  ],
  "k.wearables.place": [
-  "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.kinds/shards/relations-wearables"
  ],
  "k.wearables.wearable": [
-  "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.kinds/shards/relations-wearables"
  ],
  "k.words": [
   "k.units/shards/measures"
  ],
  "k.words.frequency": [
-  "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.kinds/shards/relations-words"
  ],
  "k.words.sense": [
   "k.attributes/shards/aspects",
-  "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.kinds/shards/relations-words"
  ],
  "k2": [
@@ -98393,6 +98739,9 @@
  ],
  "kdeyyat ej joul": [
   "k.geo/shards/africa"
+ ],
+ "ke": [
+  "k.city-records/shards/countries-001"
  ],
  "kea": [
   "k.geo/shards/islands-europe"
@@ -99456,6 +99805,7 @@
   "k.objects/schema.sop"
  ],
  "kg": [
+  "k.city-records/shards/countries-001",
   "k.units/shards/core",
   "k.words/shards/frequency-k",
   "k.words/shards/kg"
@@ -99469,6 +99819,9 @@
  ],
  "kgs": [
   "k.units/shards/currencies"
+ ],
+ "kh": [
+  "k.city-records/shards/countries-001"
  ],
  "khaba": [
   "k.biographies/shards/people-k-01"
@@ -99591,6 +99944,7 @@
   "k.geo/shards/asia"
  ],
  "ki": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-k",
   "k.words/shards/ki"
  ],
@@ -99921,6 +100275,7 @@
   "k.attributes/shards/aspects",
   "k.attributes/shards/attributes",
   "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.attributes/shards/typical",
   "k.body/schema.sop",
   "k.charts/schema.sop",
@@ -100026,6 +100381,7 @@
  ],
  "kind_of": [
   "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.kinds/shards/relations-commonsense",
   "k.kinds/shards/relations-kinds",
   "k.kinds/shards/relations-people",
@@ -100625,6 +100981,7 @@
   "k.people/shards/given-names-k"
  ],
  "km": [
+  "k.city-records/shards/countries-001",
   "k.units/shards/core",
   "k.words/shards/frequency-k",
   "k.words/shards/km"
@@ -100637,6 +100994,9 @@
  ],
  "kmf": [
   "k.units/shards/currencies"
+ ],
+ "kn": [
+  "k.city-records/shards/countries-001"
  ],
  "knack": [
   "k.words/shards/frequency-k",
@@ -101273,11 +101633,17 @@
  "košice": [
   "k.geo/shards/europe"
  ],
+ "kp": [
+  "k.city-records/shards/countries-001"
+ ],
  "kpalimé": [
   "k.geo/shards/africa"
  ],
  "kpw": [
   "k.units/shards/currencies"
+ ],
+ "kr": [
+  "k.city-records/shards/countries-001"
  ],
  "kragujevac": [
   "k.geo/shards/europe"
@@ -101618,6 +101984,9 @@
  "kvitøya": [
   "k.geo/shards/islands-europe"
  ],
+ "kw": [
+  "k.city-records/shards/countries-001"
+ ],
  "kwadwo": [
   "k.people/shards/given-names-k"
  ],
@@ -101638,6 +102007,9 @@
  ],
  "kwilu": [
   "k.geo/shards/africa"
+ ],
+ "ky": [
+  "k.city-records/shards/countries-001"
  ],
  "kyd": [
   "k.units/shards/currencies",
@@ -101711,6 +102083,9 @@
  ],
  "kyōko": [
   "k.people/shards/given-names-k"
+ ],
+ "kz": [
+  "k.city-records/shards/countries-001"
  ],
  "kzt": [
   "k.units/shards/currencies"
@@ -101797,6 +102172,7 @@
   "k.kinds/shards/relations-biographies"
  ],
  "la": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-l",
   "k.words/shards/la"
  ],
@@ -102862,6 +103238,10 @@
   "k.geo/schema.sop",
   "w.person/schema.sop"
  ],
+ "languages_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
+ ],
  "langøya": [
   "k.geo/shards/islands-europe"
  ],
@@ -103343,7 +103723,8 @@
  ],
  "latitude_source": [
   "k.attributes/shards/narration",
-  "k.kinds/shards/relations-biographies"
+  "k.kinds/shards/relations-biographies",
+  "k.kinds/shards/relations-city-records"
  ],
  "latte": [
   "k.attributes/shards/same-l",
@@ -103656,6 +104037,7 @@
  ],
  "layer": [
   "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.attributes/shards/typical",
   "k.kinds/shards/part_of",
   "k.kinds/shards/relations-motion",
@@ -103730,10 +104112,14 @@
   "k.biographies/shards/people-l-01"
  ],
  "lb": [
+  "k.city-records/shards/countries-001",
   "k.units/shards/core"
  ],
  "lbp": [
   "k.units/shards/currencies"
+ ],
+ "lc": [
+  "k.city-records/shards/countries-001"
  ],
  "le": [
   "k.words/shards/frequency-l",
@@ -106109,6 +106495,7 @@
   "k.biographies/shards/people-l-02"
  ],
  "li": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-l",
   "k.words/shards/li"
  ],
@@ -106735,7 +107122,7 @@
   "k.kinds/shards/wordnet-2"
  ],
  "lightness": [
-  "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.kinds/shards/relations-values",
   "k.units/shards/measures",
   "k.values/schema.sop"
@@ -107829,6 +108216,9 @@
  "ljudmila": [
   "k.people/shards/given-names-l"
  ],
+ "lk": [
+  "k.city-records/shards/countries-001"
+ ],
  "lkr": [
   "k.units/shards/currencies"
  ],
@@ -108398,7 +108788,8 @@
  ],
  "longitude_source": [
   "k.attributes/shards/narration",
-  "k.kinds/shards/relations-biographies"
+  "k.kinds/shards/relations-biographies",
+  "k.kinds/shards/relations-city-records"
  ],
  "longnawan": [
   "k.geo/shards/asia"
@@ -109215,9 +109606,15 @@
  "loïc": [
   "k.people/shards/given-names-l"
  ],
+ "lr": [
+  "k.city-records/shards/countries-001"
+ ],
  "lrd": [
   "k.units/shards/currencies",
   "k.units/shards/currency-words"
+ ],
+ "ls": [
+  "k.city-records/shards/countries-001"
  ],
  "lsd": [
   "k.kinds/shards/sensitive",
@@ -109228,9 +109625,11 @@
   "k.units/shards/currencies"
  ],
  "lt": [
+  "k.city-records/shards/countries-001",
   "k.values/shards/psys2"
  ],
  "lu": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-l",
   "k.words/shards/lu"
  ],
@@ -109878,8 +110277,14 @@
  "luís i of portugal": [
   "k.biographies/shards/people-l-01"
  ],
+ "lv": [
+  "k.city-records/shards/countries-001"
+ ],
  "lviv": [
   "k.geo/shards/psys2-cities-europe"
+ ],
+ "ly": [
+  "k.city-records/shards/countries-001"
  ],
  "lycurgus": [
   "k.biographies/shards/people-l-02"
@@ -110075,6 +110480,7 @@
   "k.units/shards/core"
  ],
  "ma": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-m",
   "k.words/shards/ma"
  ],
@@ -114846,6 +115252,7 @@
   "k.geo/shards/africa"
  ],
  "mc": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-m",
   "k.words/shards/mc"
  ],
@@ -114866,11 +115273,15 @@
   "k.words/shards/frequency-m",
   "k.words/shards/mc"
  ],
+ "md": [
+  "k.city-records/shards/countries-001"
+ ],
  "mdl": [
   "k.units/shards/currencies",
   "k.units/shards/currency-words"
  ],
  "me": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-m",
   "k.words/shards/me",
   "w.lang.en/shards/closed-classes",
@@ -116206,11 +116617,18 @@
  "mezhdusharsky island": [
   "k.geo/shards/islands-europe"
  ],
+ "mf": [
+  "k.city-records/shards/countries-001"
+ ],
  "mg": [
+  "k.city-records/shards/countries-001",
   "k.units/shards/core"
  ],
  "mga": [
   "k.units/shards/currencies"
+ ],
+ "mh": [
+  "k.city-records/shards/countries-001"
  ],
  "mi": [
   "k.units/shards/core",
@@ -118692,10 +119110,14 @@
  "miyu": [
   "k.people/shards/given-names-m"
  ],
+ "mk": [
+  "k.city-records/shards/countries-001"
+ ],
  "mkd": [
   "k.units/shards/currencies"
  ],
  "ml": [
+  "k.city-records/shards/countries-001",
   "k.units/shards/core"
  ],
  "mladen": [
@@ -118708,6 +119130,7 @@
   "k.geo/shards/north-america"
  ],
  "mm": [
+  "k.city-records/shards/countries-001",
   "k.units/shards/core",
   "k.words/shards/frequency-m",
   "k.words/shards/mm",
@@ -118716,10 +119139,14 @@
  "mmk": [
   "k.units/shards/currencies"
  ],
+ "mn": [
+  "k.city-records/shards/countries-001"
+ ],
  "mnt": [
   "k.units/shards/currencies"
  ],
  "mo": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-m",
   "k.words/shards/mo"
  ],
@@ -118895,6 +119322,10 @@
  ],
  "modibo keïta": [
   "k.biographies/shards/people-m-03"
+ ],
+ "modified_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
  ],
  "modify": [
   "k.actions/shards/verbs-change",
@@ -121430,6 +121861,7 @@
   "k.geo/shards/africa"
  ],
  "mp": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-m",
   "k.words/shards/mp"
  ],
@@ -121440,7 +121872,11 @@
   "k.words/shards/frequency-m",
   "k.words/shards/mp"
  ],
+ "mq": [
+  "k.city-records/shards/countries-001"
+ ],
  "mr": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-m",
   "k.words/shards/mr"
  ],
@@ -121459,6 +121895,7 @@
   "k.units/shards/currencies"
  ],
  "ms": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-m",
   "k.words/shards/ms"
  ],
@@ -121475,6 +121912,7 @@
   "k.biographies/shards/people-m-02"
  ],
  "mt": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-m",
   "k.words/shards/mt"
  ],
@@ -121485,6 +121923,7 @@
   "k.geo/shards/africa"
  ],
  "mu": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-m",
   "k.words/shards/mu"
  ],
@@ -122226,8 +122665,14 @@
   "k.words/shards/frequency-m",
   "k.words/shards/mu"
  ],
+ "mv": [
+  "k.city-records/shards/countries-001"
+ ],
  "mvr": [
   "k.units/shards/currencies"
+ ],
+ "mw": [
+  "k.city-records/shards/countries-001"
  ],
  "mwai kibaki": [
   "k.biographies/shards/people-m-01"
@@ -122238,11 +122683,15 @@
  "mwk": [
   "k.units/shards/currencies"
  ],
+ "mx": [
+  "k.city-records/shards/countries-001"
+ ],
  "mxn": [
   "k.units/shards/currencies",
   "k.units/shards/currency-words"
  ],
  "my": [
+  "k.city-records/shards/countries-001",
   "k.people/shards/given-names-m",
   "w.lang.en/shards/closed-classes",
   "w.lang.en/shards/determiners",
@@ -122335,6 +122784,9 @@
  "mytitha": [
   "k.geo/shards/asia"
  ],
+ "mz": [
+  "k.city-records/shards/countries-001"
+ ],
  "mzn": [
   "k.units/shards/currencies"
  ],
@@ -122407,6 +122859,7 @@
  "n": [
   "k.attributes/shards/aspects",
   "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.attributes/shards/typical",
   "k.diagrams/shards/diagrams",
   "k.genres/schema.sop",
@@ -122452,6 +122905,7 @@
   "k.geo/shards/oceania"
  ],
  "na": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-n",
   "k.words/shards/na"
  ],
@@ -122660,6 +123114,7 @@
   "k.attributes/shards/aspects",
   "k.attributes/shards/attributes",
   "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.attributes/shards/typical",
   "k.diagrams/schema.sop",
   "k.diagrams/shards/diagrams",
@@ -122671,6 +123126,7 @@
   "k.kinds/shards/relations-actions",
   "k.kinds/shards/relations-attributes",
   "k.kinds/shards/relations-biographies",
+  "k.kinds/shards/relations-city-records",
   "k.kinds/shards/relations-diagrams",
   "k.kinds/shards/relations-faces",
   "k.kinds/shards/relations-genres",
@@ -123445,6 +123901,9 @@
  "nazret": [
   "k.geo/shards/africa"
  ],
+ "nc": [
+  "k.city-records/shards/countries-001"
+ ],
  "nd": [
   "k.words/shards/frequency-n",
   "k.words/shards/nd"
@@ -123453,6 +123912,7 @@
   "k.geo/shards/africa"
  ],
  "ne": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-n",
   "k.words/shards/ne"
  ],
@@ -123487,7 +123947,7 @@
   "k.objects/shards/scenery"
  ],
  "near_opposite": [
-  "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.kinds/shards/relations-words"
  ],
  "near_wing": [
@@ -123803,6 +124263,10 @@
  "neighbours": [
   "k.geo/schema.sop",
   "k.people/shards/roles-social"
+ ],
+ "neighbours_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
  ],
  "neijiang": [
   "k.geo/shards/psys2-cities-asia"
@@ -124402,7 +124866,11 @@
  "nezami": [
   "k.biographies/shards/people-n-01"
  ],
+ "nf": [
+  "k.city-records/shards/countries-001"
+ ],
  "ng": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-n",
   "k.words/shards/ng"
  ],
@@ -124456,6 +124924,7 @@
   "k.geo/shards/south-america"
  ],
  "ni": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-n",
   "k.words/shards/ni"
  ],
@@ -125297,6 +125766,9 @@
  "niʻihau": [
   "k.geo/shards/islands-north-america"
  ],
+ "nl": [
+  "k.city-records/shards/countries-001"
+ ],
  "nmai": [
   "k.geo/shards/asia"
  ],
@@ -125304,6 +125776,7 @@
   "k.biographies/shards/people-n-01"
  ],
  "no": [
+  "k.city-records/shards/countries-001",
   "k.values/shards/psys2",
   "k.values/shards/scales",
   "k.words/shards/frequency-n",
@@ -126487,8 +126960,14 @@
  "noël coward": [
   "k.biographies/shards/people-n-01"
  ],
+ "np": [
+  "k.city-records/shards/countries-001"
+ ],
  "npr": [
   "k.units/shards/currencies"
+ ],
+ "nr": [
+  "k.city-records/shards/countries-001"
  ],
  "nsa": [
   "k.words/shards/frequency-n",
@@ -126496,6 +126975,7 @@
  ],
  "nu": [
   "k.attributes/shards/same-n",
+  "k.city-records/shards/countries-001",
   "k.geo/shards/asia",
   "k.words/shards/frequency-n",
   "k.words/shards/nu"
@@ -126857,6 +127337,9 @@
  ],
  "nynetjer": [
   "k.biographies/shards/people-n-01"
+ ],
+ "nz": [
+  "k.city-records/shards/countries-001"
  ],
  "nzd": [
   "k.units/shards/currencies",
@@ -128096,6 +128579,9 @@
  "olëkma": [
   "k.geo/shards/europe"
  ],
+ "om": [
+  "k.city-records/shards/countries-001"
+ ],
  "omaha": [
   "k.words/shards/frequency-o",
   "k.words/shards/om"
@@ -128710,6 +129196,7 @@
  "opposite": [
   "k.actions/schema.sop",
   "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.colours/schema.sop",
   "k.feelings/schema.sop",
   "k.kinds/shards/relations-actions",
@@ -130298,6 +130785,7 @@
   "k.biographies/shards/people-p-02"
  ],
  "pa": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-p",
   "k.words/shards/pa"
  ],
@@ -130834,6 +131322,7 @@
  "pair": [
   "k.actions/shards/verbs-group",
   "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.kinds/shards/relations-layouts",
   "k.kinds/shards/relations-wearables",
   "k.layouts/schema.sop",
@@ -132040,6 +132529,7 @@
  "part_of": [
   "k.attributes/shards/aspects",
   "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.kinds/shards/relations-body",
   "k.kinds/shards/relations-commonsense",
   "k.kinds/shards/relations-words",
@@ -133192,6 +133682,7 @@
   "k.words/shards/pd"
  ],
  "pe": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-p",
   "k.words/shards/pe"
  ],
@@ -135049,8 +135540,17 @@
  "peyo": [
   "k.biographies/shards/people-p-02"
  ],
+ "pf": [
+  "k.city-records/shards/countries-001"
+ ],
+ "pg": [
+  "k.city-records/shards/countries-001"
+ ],
  "pgk": [
   "k.units/shards/currencies"
+ ],
+ "ph": [
+  "k.city-records/shards/countries-001"
  ],
  "phablet": [
   "k.objects/shards/openmoji-technology-01"
@@ -135426,6 +135926,10 @@
   "k.words/shards/frequency-p",
   "k.words/shards/ph",
   "k.objects/shards/noto-phone-01"
+ ],
+ "phone_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
  ],
  "phones": [
   "k.objects/shards/home"
@@ -137319,8 +137823,14 @@
  "pjs": [
   "k.wearables/shards/wearables"
  ],
+ "pk": [
+  "k.city-records/shards/countries-001"
+ ],
  "pkr": [
   "k.units/shards/currencies"
+ ],
+ "pl": [
+  "k.city-records/shards/countries-001"
  ],
  "placard": [
   "k.attributes/shards/drawn-noto",
@@ -138304,9 +138814,13 @@
   "k.biographies/shards/people-p-02"
  ],
  "pm": [
+  "k.city-records/shards/countries-001",
   "k.time/schema.sop",
   "k.words/shards/frequency-p",
   "k.words/shards/pm"
+ ],
+ "pn": [
+  "k.city-records/shards/countries-001"
  ],
  "pneumonia": [
   "k.words/shards/frequency-p",
@@ -139893,10 +140407,15 @@
   "k.attributes/shards/typical",
   "k.charts/shards/measures",
   "k.geo/schema.sop",
+  "k.kinds/shards/relations-city-records",
   "k.kinds/shards/relations-geo",
   "k.units/shards/measures",
   "k.words/shards/frequency-p",
   "k.words/shards/po"
+ ],
+ "population_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
  ],
  "porcelain": [
   "k.words/shards/frequency-p",
@@ -140202,7 +140721,7 @@
   "k.geo/shards/europe"
  ],
  "pos": [
-  "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.kinds/shards/relations-words",
   "k.words/schema.sop"
  ],
@@ -140373,6 +140892,14 @@
  ],
  "postal worker": [
   "k.people/shards/roles-jobs"
+ ],
+ "postal_format_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
+ ],
+ "postal_regex_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
  ],
  "postbox": [
   "k.attributes/shards/drawn-noto",
@@ -140725,6 +141252,7 @@
   "k.geo/shards/psys2-cities-europe"
  ],
  "pr": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-p",
   "k.words/shards/pr"
  ],
@@ -142248,6 +142776,7 @@
   "k.geo/shards/islands-africa"
  ],
  "ps": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-p",
   "k.words/shards/ps"
  ],
@@ -142301,6 +142830,9 @@
  "psychotic": [
   "k.words/shards/frequency-p",
   "k.words/shards/ps"
+ ],
+ "pt": [
+  "k.city-records/shards/countries-001"
  ],
  "pteridophyte": [
   "k.kinds/shards/wordnet-1",
@@ -143063,6 +143595,12 @@
  "puzzled": [
   "k.feelings/shards/feelings"
  ],
+ "pw": [
+  "k.city-records/shards/countries-001"
+ ],
+ "py": [
+  "k.city-records/shards/countries-001"
+ ],
  "pyasina": [
   "k.geo/shards/europe"
  ],
@@ -143213,6 +143751,9 @@
  "q": [
   "k.words/shards/frequency-q",
   "k.words/shards/q"
+ ],
+ "qa": [
+  "k.city-records/shards/countries-001"
  ],
  "qa'a": [
   "k.biographies/shards/people-q-01"
@@ -145316,6 +145857,7 @@
   "k.objects/shards/openmoji-technology-02"
  ],
  "re": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-r",
   "k.words/shards/re"
  ],
@@ -150074,6 +150616,7 @@
   "k.units/shards/currency-words"
  ],
  "ro": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-r",
   "k.words/shards/ro"
  ],
@@ -152310,10 +152853,14 @@
  "roza otunbayeva": [
   "k.biographies/shards/people-r-02"
  ],
+ "rs": [
+  "k.city-records/shards/countries-001"
+ ],
  "rsd": [
   "k.units/shards/currencies"
  ],
  "ru": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-r",
   "k.words/shards/ru"
  ],
@@ -152988,6 +153535,9 @@
   "k.words/shards/frequency-r",
   "k.words/shards/rv"
  ],
+ "rw": [
+  "k.city-records/shards/countries-001"
+ ],
  "rwanda": [
   "k.geo/shards/africa",
   "k.geo/shards/africa-borders",
@@ -153131,6 +153681,7 @@
   "k.geo/shards/africa"
  ],
  "sa": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-s",
   "k.words/shards/sa"
  ],
@@ -155298,7 +155849,7 @@
   "k.units/shards/measures"
  ],
  "saturation": [
-  "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.kinds/shards/relations-values",
   "k.units/shards/measures",
   "k.values/schema.sop"
@@ -155717,8 +156268,14 @@
  "saša": [
   "k.people/shards/given-names-s"
  ],
+ "sb": [
+  "k.city-records/shards/countries-001"
+ ],
  "sbd": [
   "k.units/shards/currencies"
+ ],
+ "sc": [
+  "k.city-records/shards/countries-001"
  ],
  "scaffold": [
   "k.kinds/shards/part_of-wordnet-3",
@@ -157524,10 +158081,14 @@
  "scyros": [
   "k.geo/shards/islands-europe"
  ],
+ "sd": [
+  "k.city-records/shards/countries-001"
+ ],
  "sdg": [
   "k.units/shards/currencies"
  ],
  "se": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-s",
   "k.words/shards/se"
  ],
@@ -158123,6 +158684,10 @@
  "secondary": [
   "k.words/shards/frequency-s",
   "k.words/shards/se"
+ ],
+ "secondary_country_codes_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
  ],
  "seconds": [
   "k.time/shards/calendar",
@@ -159587,9 +160152,15 @@
  "sfântu gheorghe": [
   "k.geo/shards/psys2-cities-europe"
  ],
+ "sg": [
+  "k.city-records/shards/countries-001"
+ ],
  "sgd": [
   "k.units/shards/currencies",
   "k.units/shards/currency-words"
+ ],
+ "sh": [
+  "k.city-records/shards/countries-001"
  ],
  "shabeelle": [
   "k.geo/shards/africa"
@@ -161621,6 +162192,7 @@
   "k.geo/shards/islands-asia"
  ],
  "si": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-s",
   "k.words/shards/si"
  ],
@@ -162959,6 +163531,12 @@
   "k.kinds/shards/relations-space",
   "k.units/shards/measures"
  ],
+ "sj": [
+  "k.city-records/shards/countries-001"
+ ],
+ "sk": [
+  "k.city-records/shards/countries-001"
+ ],
  "skalistyy golets": [
   "k.geo/shards/asia"
  ],
@@ -163320,6 +163898,9 @@
   "k.parts/shards/s",
   "k.words/shards/frequency-s",
   "k.words/shards/sk"
+ ],
+ "sl": [
+  "k.city-records/shards/countries-001"
  ],
  "slab": [
   "k.attributes/shards/drawn-hand",
@@ -163987,6 +164568,9 @@
  "slættaratindur": [
   "k.geo/shards/europe"
  ],
+ "sm": [
+  "k.city-records/shards/countries-001"
+ ],
  "smack": [
   "k.words/shards/frequency-s",
   "k.words/shards/sm"
@@ -164201,6 +164785,9 @@
  ],
  "smøla": [
   "k.geo/shards/islands-europe"
+ ],
+ "sn": [
+  "k.city-records/shards/countries-001"
  ],
  "snack": [
   "k.words/shards/frequency-s",
@@ -164575,6 +165162,7 @@
   "k.geo/shards/europe"
  ],
  "so": [
+  "k.city-records/shards/countries-001",
   "k.values/shards/scales",
   "k.words/shards/frequency-s",
   "k.words/shards/so",
@@ -167214,6 +167802,9 @@
   "k.words/shards/frequency-s",
   "k.words/shards/sq"
  ],
+ "sr": [
+  "k.city-records/shards/countries-001"
+ ],
  "srd": [
   "k.units/shards/currencies",
   "k.units/shards/currency-words"
@@ -167253,11 +167844,15 @@
   "k.people/shards/given-names-s"
  ],
  "ss": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-s",
   "k.words/shards/ss"
  ],
  "ssp": [
   "k.units/shards/currencies"
+ ],
+ "st": [
+  "k.city-records/shards/countries-001"
  ],
  "st lucia": [
   "k.geo/shards/psys2-countries"
@@ -171171,7 +171766,7 @@
   "k.words/shards/su"
  ],
  "supersense": [
-  "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.kinds/shards/relations-words",
   "k.words/schema.sop"
  ],
@@ -171593,6 +172188,9 @@
  ],
  "suō ōshima": [
   "k.geo/shards/islands-asia"
+ ],
+ "sv": [
+  "k.city-records/shards/countries-001"
  ],
  "svalbard": [
   "k.geo/shards/psys2-countries"
@@ -172308,6 +172906,12 @@
   "k.words/shards/frequency-s",
   "k.words/shards/sw"
  ],
+ "sx": [
+  "k.city-records/shards/countries-001"
+ ],
+ "sy": [
+  "k.city-records/shards/countries-001"
+ ],
  "syagrius": [
   "k.biographies/shards/people-s-01"
  ],
@@ -172424,7 +173028,7 @@
  ],
  "synonym": [
   "k.attributes/shards/aspects",
-  "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.kinds/shards/relations-words",
   "k.words/schema.sop"
  ],
@@ -172527,6 +173131,9 @@
  ],
  "syvash": [
   "k.geo/shards/europe"
+ ],
+ "sz": [
+  "k.city-records/shards/countries-001"
  ],
  "szabolcs": [
   "k.people/shards/given-names-s"
@@ -174264,8 +174871,14 @@
   "k.objects/shards/noto-light-video-01",
   "k.objects/shards/noto-music-02"
  ],
+ "tc": [
+  "k.city-records/shards/countries-001"
+ ],
  "tchad": [
   "k.geo/shards/aliases"
+ ],
+ "td": [
+  "k.city-records/shards/countries-001"
  ],
  "te": [
   "k.words/shards/frequency-t",
@@ -175443,7 +176056,14 @@
  "teófilo stevenson": [
   "k.biographies/shards/people-t-01"
  ],
+ "tf": [
+  "k.city-records/shards/countries-001"
+ ],
+ "tg": [
+  "k.city-records/shards/countries-001"
+ ],
  "th": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-t",
   "k.words/shards/th"
  ],
@@ -179309,6 +179929,10 @@
  "time-out": [
   "k.words/shards/ti"
  ],
+ "time_zone_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
+ ],
  "timea": [
   "k.people/shards/given-names-t"
  ],
@@ -179377,6 +180001,8 @@
   "k.words/shards/ti"
  ],
  "timezone": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records",
   "k.time/schema.sop",
   "w.calendar/schema.sop",
   "w.request/schema.sop"
@@ -179842,6 +180468,9 @@
  "tiësto": [
   "k.biographies/shards/people-t-01"
  ],
+ "tj": [
+  "k.city-records/shards/countries-001"
+ ],
  "tjalling koopmans": [
   "k.biographies/shards/people-t-01"
  ],
@@ -179854,6 +180483,12 @@
  "tjörn": [
   "k.geo/shards/islands-europe"
  ],
+ "tk": [
+  "k.city-records/shards/countries-001"
+ ],
+ "tl": [
+  "k.city-records/shards/countries-001"
+ ],
  "tlalnepantla": [
   "k.geo/shards/psys2-cities-north-america"
  ],
@@ -179863,8 +180498,18 @@
  "tlaquepaque": [
   "k.geo/shards/psys2-cities-north-america"
  ],
+ "tld_source": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-city-records"
+ ],
+ "tm": [
+  "k.city-records/shards/countries-001"
+ ],
  "tmt": [
   "k.units/shards/currencies"
+ ],
+ "tn": [
+  "k.city-records/shards/countries-001"
  ],
  "tnd": [
   "k.units/shards/currencies"
@@ -179877,6 +180522,7 @@
   "k.actions/shards/verbs-undo",
   "k.attributes/shards/narration",
   "k.attributes/shards/typical",
+  "k.city-records/shards/countries-001",
   "k.kinds/shards/relations-layouts",
   "k.kinds/shards/relations-styles",
   "k.kinds/shards/structures",
@@ -181806,6 +182452,9 @@
  "toše proeski": [
   "k.biographies/shards/people-t-02"
  ],
+ "tr": [
+  "k.city-records/shards/countries-001"
+ ],
  "trabasso1985": [
   "k.story/shards/sources"
  ],
@@ -183358,6 +184007,9 @@
  "tsvetana pironkova": [
   "k.biographies/shards/people-t-02"
  ],
+ "tt": [
+  "k.city-records/shards/countries-001"
+ ],
  "ttd": [
   "k.units/shards/currencies",
   "k.units/shards/currency-words"
@@ -184043,6 +184695,7 @@
   "k.people/shards/given-names-t"
  ],
  "tv": [
+  "k.city-records/shards/countries-001",
   "k.shapes/shards/psys2",
   "k.words/shards/frequency-t",
   "k.words/shards/tv",
@@ -184050,6 +184703,9 @@
  ],
  "tvertsa": [
   "k.geo/shards/europe"
+ ],
+ "tw": [
+  "k.city-records/shards/countries-001"
  ],
  "twain": [
   "k.words/shards/frequency-t",
@@ -184460,6 +185116,9 @@
  "tyung": [
   "k.geo/shards/europe"
  ],
+ "tz": [
+  "k.city-records/shards/countries-001"
+ ],
  "tzipi livni": [
   "k.biographies/shards/people-t-02"
  ],
@@ -184528,6 +185187,9 @@
  ],
  "u.s. virgin is.": [
   "k.geo/shards/north-america"
+ ],
+ "ua": [
+  "k.city-records/shards/countries-001"
  ],
  "ua pou": [
   "k.geo/shards/islands-europe"
@@ -184601,6 +185263,9 @@
  ],
  "ufuk": [
   "k.people/shards/given-names-u"
+ ],
+ "ug": [
+  "k.city-records/shards/countries-001"
  ],
  "ugalla": [
   "k.geo/shards/africa"
@@ -184768,6 +185433,7 @@
   "k.biographies/shards/people-u-01"
  ],
  "um": [
+  "k.city-records/shards/countries-001",
   "w.lang.en/shards/closed-classes",
   "w.lang.en/shards/fn"
  ],
@@ -185809,6 +186475,7 @@
   "k.geo/shards/islands-europe"
  ],
  "us": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-u",
   "k.words/shards/us",
   "w.lang.en/shards/closed-classes",
@@ -185828,7 +186495,7 @@
   "k.words/shards/us"
  ],
  "usage": [
-  "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.kinds/shards/relations-words",
   "k.words/schema.sop"
  ],
@@ -186034,8 +186701,14 @@
  "uwe seeler": [
   "k.biographies/shards/people-u-01"
  ],
+ "uy": [
+  "k.city-records/shards/countries-001"
+ ],
  "uyu": [
   "k.units/shards/currencies"
+ ],
+ "uz": [
+  "k.city-records/shards/countries-001"
  ],
  "uzbekistan": [
   "k.geo/shards/asia",
@@ -186066,6 +186739,7 @@
   "k.biographies/shards/people-v-01"
  ],
  "va": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-v",
   "k.words/shards/va"
  ],
@@ -186728,6 +187402,9 @@
  "vaygach island": [
   "k.geo/shards/islands-europe"
  ],
+ "vc": [
+  "k.city-records/shards/countries-001"
+ ],
  "vcr": [
   "k.attributes/shards/numbers-p-z",
   "k.attributes/shards/same-v",
@@ -186740,6 +187417,9 @@
   "k.words/shards/frequency-v",
   "k.words/shards/vc",
   "k.objects/shards/noto-light-video-02"
+ ],
+ "ve": [
+  "k.city-records/shards/countries-001"
  ],
  "veal": [
   "k.attributes/shards/same-v",
@@ -187524,10 +188204,14 @@
  "vets": [
   "k.people/shards/roles-jobs"
  ],
+ "vg": [
+  "k.city-records/shards/countries-001"
+ ],
  "vhs": [
   "k.objects/shards/noto-light-video-02"
  ],
  "vi": [
+  "k.city-records/shards/countries-001",
   "k.words/shards/frequency-v",
   "k.words/shards/vi"
  ],
@@ -188626,6 +189310,9 @@
  "vltava": [
   "k.geo/shards/europe"
  ],
+ "vn": [
+  "k.city-records/shards/countries-001"
+ ],
  "vnd": [
   "k.units/shards/currencies"
  ],
@@ -188893,6 +189580,9 @@
  "vreni schneider": [
   "k.biographies/shards/people-v-01"
  ],
+ "vu": [
+  "k.city-records/shards/countries-001"
+ ],
  "vuk": [
   "k.people/shards/given-names-v"
  ],
@@ -189025,6 +189715,7 @@
  ],
  "w": [
   "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.composition2d/schema.sop",
   "k.drawing/schema.sop",
   "k.faces/schema.sop",
@@ -191636,6 +192327,9 @@
  "wetted": [
   "k.actions/shards/actions-make-change",
   "k.words/shards/we"
+ ],
+ "wf": [
+  "k.city-records/shards/countries-001"
  ],
  "whack": [
   "k.words/shards/frequency-w",
@@ -194453,7 +195147,7 @@
   "k.objects/shards/noto-animal-mammal-06"
  ],
  "word": [
-  "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.kinds/shards/arguments",
   "k.words/schema.sop",
   "k.words/shards/frequency-w",
@@ -194696,11 +195390,11 @@
   "k.feelings/shards/feelings"
  ],
  "worn_for": [
-  "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.kinds/shards/relations-wearables"
  ],
  "worn_on": [
-  "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.kinds/shards/relations-wearables",
   "k.layouts/shards/joins"
  ],
@@ -195004,6 +195698,9 @@
  "wrongdoer": [
   "k.kinds/shards/wordnet-2"
  ],
+ "ws": [
+  "k.city-records/shards/countries-001"
+ ],
  "wst": [
   "k.units/shards/currencies"
  ],
@@ -195098,6 +195795,7 @@
  ],
  "x": [
   "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.attributes/shards/typical",
   "k.charts/schema.sop",
   "k.composition2d/schema.sop",
@@ -195269,6 +195967,9 @@
  "xi’an": [
   "k.geo/shards/psys2-cities-asia"
  ],
+ "xk": [
+  "k.city-records/shards/countries-001"
+ ],
  "xmas": [
   "k.scenes/shards/scenes-other"
  ],
@@ -195316,6 +196017,7 @@
  ],
  "y": [
   "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.attributes/shards/typical",
   "k.charts/schema.sop",
   "k.composition2d/schema.sop",
@@ -195707,6 +196409,9 @@
  ],
  "yd": [
   "k.units/shards/core"
+ ],
+ "ye": [
+  "k.city-records/shards/countries-001"
  ],
  "yea": [
   "k.values/shards/psys2",
@@ -196253,6 +196958,9 @@
  "ysyk köl": [
   "k.geo/shards/asia"
  ],
+ "yt": [
+  "k.city-records/shards/countries-001"
+ ],
  "yu": [
   "k.geo/shards/asia"
  ],
@@ -196451,6 +197159,7 @@
   "k.words/shards/z"
  ],
  "za": [
+  "k.city-records/shards/countries-001",
   "k.geo/shards/asia"
  ],
  "za det gyi island": [
@@ -196898,7 +197607,7 @@
   "k.words/shards/zi"
  ],
  "zipf": [
-  "k.attributes/shards/narration",
+  "k.attributes/shards/narration-02",
   "k.kinds/shards/relations-words",
   "k.units/shards/measures",
   "k.words/schema.sop"
@@ -196947,6 +197656,9 @@
  ],
  "zlín": [
   "k.geo/shards/europe"
+ ],
+ "zm": [
+  "k.city-records/shards/countries-001"
  ],
  "zmw": [
   "k.units/shards/currencies"
@@ -197137,6 +197849,9 @@
  ],
  "zvonko": [
   "k.people/shards/given-names-z"
+ ],
+ "zw": [
+  "k.city-records/shards/countries-001"
  ],
  "zwg": [
   "k.units/shards/currencies"

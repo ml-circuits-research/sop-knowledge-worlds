@@ -24,6 +24,7 @@ export const MEASURES = {
     '*': { ordinal: ord }, shard: { bytes: { counts: 'byte' } } },
   // Reader template paths and array positions are ordinals, never physical quantities.
   'w.reader.en': { node: { index: ord }, step: { at: ord, index: ord } },
+  'k.city-records': { city: { population: { counts: 'person' }, elevation: { unit: 'metre' } } },
   'k.geo': {
     '*': { ...BOX, area_about: km2 },
     country: { population: { counts: 'person' }, area: km2 },

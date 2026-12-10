@@ -1,5 +1,5 @@
 {
- "version": "d97fa45b5494",
+ "version": "f0b777f3c9fe",
  "sopworld": "747b51e",
  "worlds": [
   {
@@ -4709,10 +4709,65 @@
      "warnings": []
     },
     {
+     "id": "k.attributes/shards/narration-02",
+     "path": "k.attributes/shards/narration-02.sop",
+     "wires": 44,
+     "bytes": 8844,
+     "keys": [
+      "about",
+      "band",
+      "body_part",
+      "covers",
+      "drawing",
+      "face",
+      "face_slot",
+      "figure",
+      "figure_slot",
+      "gloss",
+      "h",
+      "instance_of",
+      "is_a",
+      "k.values.fill",
+      "k.values.reply",
+      "k.values.shade",
+      "k.wearables.place",
+      "k.wearables.wearable",
+      "k.words.frequency",
+      "k.words.sense",
+      "kind",
+      "kind_of",
+      "layer",
+      "lightness",
+      "n",
+      "name",
+      "near_opposite",
+      "opposite",
+      "pair",
+      "part_of",
+      "pos",
+      "saturation",
+      "supersense",
+      "synonym",
+      "usage",
+      "w",
+      "word",
+      "worn_for",
+      "worn_on",
+      "x",
+      "y",
+      "zipf"
+     ],
+     "sources": [
+      "hand-core-1"
+     ],
+     "license": "CC0-1.0",
+     "warnings": []
+    },
+    {
      "id": "k.attributes/shards/narration",
      "path": "k.attributes/shards/narration.sop",
-     "wires": 1558,
-     "bytes": 303725,
+     "wires": 1559,
+     "bytes": 306289,
      "keys": [
       "a",
       "about",
@@ -4720,12 +4775,17 @@
       "accidental",
       "act",
       "action",
+      "admin1_code_source",
+      "admin2_code_source",
+      "admin3_code_source",
+      "admin4_code_source",
       "after",
       "after_particle",
       "age",
       "age_years_about",
       "also",
       "also_move",
+      "alternate_names_source",
       "am_pm",
       "among",
       "amount_about",
@@ -4738,9 +4798,11 @@
       "archipelago",
       "area",
       "area_about",
+      "area_source",
       "arranged",
       "as",
       "as_of",
+      "ascii_name_source",
       "aspect",
       "at",
       "attribute",
@@ -4772,7 +4834,6 @@
       "blocks",
       "blur",
       "body",
-      "body_part",
       "bone",
       "botanically",
       "bottom",
@@ -4786,6 +4847,7 @@
       "cannot",
       "capital",
       "capital_of",
+      "capital_source",
       "categories_max",
       "caused_by",
       "centered",
@@ -4813,6 +4875,7 @@
       "context",
       "continent",
       "continent_label_source",
+      "continent_source",
       "contractions",
       "contrast",
       "corners",
@@ -4826,6 +4889,8 @@
       "covering",
       "covers",
       "css",
+      "currency_code_source",
+      "currency_name_source",
       "cycle",
       "darker",
       "data",
@@ -4837,6 +4902,7 @@
       "default_type",
       "definitions",
       "degree",
+      "dem_source",
       "depth",
       "derived",
       "detail",
@@ -4870,6 +4936,7 @@
       "edges",
       "element",
       "elevation",
+      "elevation_source",
       "else_key",
       "emits",
       "encoding",
@@ -4880,6 +4947,7 @@
       "equal_sides",
       "equals",
       "equals_key",
+      "equivalent_fips_source",
       "event",
       "every",
       "evidence",
@@ -4894,20 +4962,20 @@
       "eyebrows",
       "eyes",
       "face",
-      "face_slot",
       "faces",
       "fact",
       "factor",
       "family",
       "feature",
+      "feature_class_source",
+      "feature_code_source",
       "feel",
-      "figure",
-      "figure_slot",
       "filename",
       "fill",
       "filler",
       "fills",
       "finding",
+      "fips_source",
       "first",
       "first_event",
       "flat",
@@ -4927,6 +4995,7 @@
       "generic",
       "genre",
       "geometry",
+      "geoname_id",
       "gives",
       "glasses",
       "gloss",
@@ -4976,11 +5045,12 @@
       "industry",
       "inside",
       "instance",
-      "instance_of",
       "invert",
       "iri",
       "is",
       "is_a",
+      "iso3_source",
+      "iso_numeric_source",
       "k.actions.act",
       "k.actions.action",
       "k.actions.family",
@@ -5018,6 +5088,9 @@
       "k.charts.relationship",
       "k.charts.rule",
       "k.charts.source",
+      "k.city-records.asset",
+      "k.city-records.city",
+      "k.city-records.country",
       "k.colours.basic",
       "k.colours.colour",
       "k.colours.mix",
@@ -5205,17 +5278,10 @@
       "k.values.coloured",
       "k.values.comparative",
       "k.values.direction",
-      "k.values.fill",
       "k.values.position",
-      "k.values.reply",
       "k.values.scale",
       "k.values.set_word",
-      "k.values.shade",
       "k.values.step",
-      "k.wearables.place",
-      "k.wearables.wearable",
-      "k.words.frequency",
-      "k.words.sense",
       "key",
       "kind",
       "kind_of",
@@ -5226,6 +5292,7 @@
       "landlocked",
       "language",
       "language_count_source",
+      "languages_source",
       "last",
       "lasts",
       "lat",
@@ -5245,7 +5312,6 @@
       "lies",
       "light_years_about",
       "lighter",
-      "lightness",
       "live",
       "lon",
       "longitude_source",
@@ -5277,6 +5343,7 @@
       "minutes",
       "mirror",
       "mode",
+      "modified_source",
       "money",
       "moons",
       "moons_about",
@@ -5292,11 +5359,11 @@
       "narrate",
       "narrow",
       "natural",
-      "near_opposite",
       "neck",
       "needed",
       "needs",
       "neighbour",
+      "neighbours_source",
       "next",
       "nodes",
       "non_english_page_views_source",
@@ -5355,6 +5422,7 @@
       "per",
       "person",
       "person_also",
+      "phone_source",
       "picks",
       "pitch_class",
       "place",
@@ -5365,8 +5433,10 @@
       "points_min",
       "political_continent",
       "population",
-      "pos",
+      "population_source",
       "pose",
+      "postal_format_source",
+      "postal_regex_source",
       "predicate",
       "present",
       "price_class",
@@ -5408,7 +5478,6 @@
       "rule",
       "salience",
       "saturate",
-      "saturation",
       "scale",
       "scene",
       "scope",
@@ -5418,6 +5487,7 @@
       "seat_x",
       "seat_y",
       "second_event",
+      "secondary_country_codes_source",
       "semitones",
       "sense",
       "sensitive",
@@ -5466,11 +5536,9 @@
       "subject_x",
       "subject_y",
       "summer_time",
-      "supersense",
       "surface",
       "symbol",
       "symmetric",
-      "synonym",
       "system",
       "tail",
       "takes",
@@ -5482,8 +5550,11 @@
       "theme",
       "thing",
       "time",
+      "time_zone_source",
+      "timezone",
       "tint",
       "tint_amount",
+      "tld_source",
       "to",
       "together",
       "tolerance",
@@ -5504,7 +5575,6 @@
       "unsure",
       "until",
       "upto",
-      "usage",
       "used_by",
       "used_for",
       "user_facing",
@@ -5540,16 +5610,12 @@
       "wikidata",
       "with",
       "within",
-      "word",
       "works_at",
       "world",
-      "worn_for",
-      "worn_on",
       "x",
       "y",
       "year",
-      "z",
-      "zipf"
+      "z"
      ],
      "sources": [
       "hand-core-1"
@@ -25161,6 +25227,1460 @@
    ],
    "licenses": [
     "CC0-1.0"
+   ],
+   "warnings": []
+  },
+  {
+   "id": "k.city-records",
+   "version": "1",
+   "schema": "k.city-records/schema.sop",
+   "exports": [
+    "k.city-records.asset",
+    "k.city-records.city",
+    "k.city-records.country"
+   ],
+   "depends": [],
+   "indexedFields": {
+    "k.city-records.country": [
+     "country_code"
+    ]
+   },
+   "shards": [
+    {
+     "id": "k.city-records/shards/cities-001",
+     "path": "k.city-records/shards/cities-001.sop",
+     "wires": 333,
+     "bytes": 275170,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-002",
+     "path": "k.city-records/shards/cities-002.sop",
+     "wires": 273,
+     "bytes": 274837,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-003",
+     "path": "k.city-records/shards/cities-003.sop",
+     "wires": 338,
+     "bytes": 274670,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-004",
+     "path": "k.city-records/shards/cities-004.sop",
+     "wires": 362,
+     "bytes": 274683,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-005",
+     "path": "k.city-records/shards/cities-005.sop",
+     "wires": 343,
+     "bytes": 274827,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-006",
+     "path": "k.city-records/shards/cities-006.sop",
+     "wires": 387,
+     "bytes": 274819,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-007",
+     "path": "k.city-records/shards/cities-007.sop",
+     "wires": 408,
+     "bytes": 274903,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-008",
+     "path": "k.city-records/shards/cities-008.sop",
+     "wires": 383,
+     "bytes": 274868,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-009",
+     "path": "k.city-records/shards/cities-009.sop",
+     "wires": 402,
+     "bytes": 275162,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-010",
+     "path": "k.city-records/shards/cities-010.sop",
+     "wires": 389,
+     "bytes": 274654,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-011",
+     "path": "k.city-records/shards/cities-011.sop",
+     "wires": 405,
+     "bytes": 274700,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-012",
+     "path": "k.city-records/shards/cities-012.sop",
+     "wires": 360,
+     "bytes": 274636,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-013",
+     "path": "k.city-records/shards/cities-013.sop",
+     "wires": 370,
+     "bytes": 274791,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-014",
+     "path": "k.city-records/shards/cities-014.sop",
+     "wires": 367,
+     "bytes": 274661,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-015",
+     "path": "k.city-records/shards/cities-015.sop",
+     "wires": 373,
+     "bytes": 275192,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-016",
+     "path": "k.city-records/shards/cities-016.sop",
+     "wires": 350,
+     "bytes": 275202,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-017",
+     "path": "k.city-records/shards/cities-017.sop",
+     "wires": 350,
+     "bytes": 274312,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-018",
+     "path": "k.city-records/shards/cities-018.sop",
+     "wires": 351,
+     "bytes": 274694,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-019",
+     "path": "k.city-records/shards/cities-019.sop",
+     "wires": 363,
+     "bytes": 274538,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-020",
+     "path": "k.city-records/shards/cities-020.sop",
+     "wires": 368,
+     "bytes": 275082,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-021",
+     "path": "k.city-records/shards/cities-021.sop",
+     "wires": 409,
+     "bytes": 274989,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-022",
+     "path": "k.city-records/shards/cities-022.sop",
+     "wires": 380,
+     "bytes": 274475,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-023",
+     "path": "k.city-records/shards/cities-023.sop",
+     "wires": 335,
+     "bytes": 275234,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-024",
+     "path": "k.city-records/shards/cities-024.sop",
+     "wires": 336,
+     "bytes": 274661,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-025",
+     "path": "k.city-records/shards/cities-025.sop",
+     "wires": 332,
+     "bytes": 275103,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-026",
+     "path": "k.city-records/shards/cities-026.sop",
+     "wires": 339,
+     "bytes": 274578,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-027",
+     "path": "k.city-records/shards/cities-027.sop",
+     "wires": 350,
+     "bytes": 275083,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-028",
+     "path": "k.city-records/shards/cities-028.sop",
+     "wires": 358,
+     "bytes": 275142,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-029",
+     "path": "k.city-records/shards/cities-029.sop",
+     "wires": 357,
+     "bytes": 274575,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-030",
+     "path": "k.city-records/shards/cities-030.sop",
+     "wires": 388,
+     "bytes": 274601,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-031",
+     "path": "k.city-records/shards/cities-031.sop",
+     "wires": 371,
+     "bytes": 274885,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-032",
+     "path": "k.city-records/shards/cities-032.sop",
+     "wires": 324,
+     "bytes": 274715,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-033",
+     "path": "k.city-records/shards/cities-033.sop",
+     "wires": 339,
+     "bytes": 275033,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-034",
+     "path": "k.city-records/shards/cities-034.sop",
+     "wires": 352,
+     "bytes": 274799,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-035",
+     "path": "k.city-records/shards/cities-035.sop",
+     "wires": 357,
+     "bytes": 275143,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-036",
+     "path": "k.city-records/shards/cities-036.sop",
+     "wires": 386,
+     "bytes": 275017,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-037",
+     "path": "k.city-records/shards/cities-037.sop",
+     "wires": 380,
+     "bytes": 274600,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-038",
+     "path": "k.city-records/shards/cities-038.sop",
+     "wires": 369,
+     "bytes": 275189,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-039",
+     "path": "k.city-records/shards/cities-039.sop",
+     "wires": 392,
+     "bytes": 275066,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-040",
+     "path": "k.city-records/shards/cities-040.sop",
+     "wires": 349,
+     "bytes": 275186,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-041",
+     "path": "k.city-records/shards/cities-041.sop",
+     "wires": 391,
+     "bytes": 274327,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-042",
+     "path": "k.city-records/shards/cities-042.sop",
+     "wires": 383,
+     "bytes": 274920,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-043",
+     "path": "k.city-records/shards/cities-043.sop",
+     "wires": 381,
+     "bytes": 274799,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-044",
+     "path": "k.city-records/shards/cities-044.sop",
+     "wires": 386,
+     "bytes": 274744,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-045",
+     "path": "k.city-records/shards/cities-045.sop",
+     "wires": 376,
+     "bytes": 274952,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-046",
+     "path": "k.city-records/shards/cities-046.sop",
+     "wires": 381,
+     "bytes": 275087,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-047",
+     "path": "k.city-records/shards/cities-047.sop",
+     "wires": 384,
+     "bytes": 274415,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-048",
+     "path": "k.city-records/shards/cities-048.sop",
+     "wires": 427,
+     "bytes": 275139,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-049",
+     "path": "k.city-records/shards/cities-049.sop",
+     "wires": 434,
+     "bytes": 275234,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-050",
+     "path": "k.city-records/shards/cities-050.sop",
+     "wires": 359,
+     "bytes": 274737,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-051",
+     "path": "k.city-records/shards/cities-051.sop",
+     "wires": 370,
+     "bytes": 274419,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-052",
+     "path": "k.city-records/shards/cities-052.sop",
+     "wires": 386,
+     "bytes": 275143,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-053",
+     "path": "k.city-records/shards/cities-053.sop",
+     "wires": 382,
+     "bytes": 274781,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-054",
+     "path": "k.city-records/shards/cities-054.sop",
+     "wires": 361,
+     "bytes": 274441,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-055",
+     "path": "k.city-records/shards/cities-055.sop",
+     "wires": 358,
+     "bytes": 274658,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-056",
+     "path": "k.city-records/shards/cities-056.sop",
+     "wires": 403,
+     "bytes": 274597,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-057",
+     "path": "k.city-records/shards/cities-057.sop",
+     "wires": 358,
+     "bytes": 274950,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-058",
+     "path": "k.city-records/shards/cities-058.sop",
+     "wires": 318,
+     "bytes": 275090,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-059",
+     "path": "k.city-records/shards/cities-059.sop",
+     "wires": 344,
+     "bytes": 274487,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-060",
+     "path": "k.city-records/shards/cities-060.sop",
+     "wires": 352,
+     "bytes": 274954,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-061",
+     "path": "k.city-records/shards/cities-061.sop",
+     "wires": 340,
+     "bytes": 275035,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-062",
+     "path": "k.city-records/shards/cities-062.sop",
+     "wires": 343,
+     "bytes": 274615,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-063",
+     "path": "k.city-records/shards/cities-063.sop",
+     "wires": 378,
+     "bytes": 274648,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-064",
+     "path": "k.city-records/shards/cities-064.sop",
+     "wires": 396,
+     "bytes": 274621,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-065",
+     "path": "k.city-records/shards/cities-065.sop",
+     "wires": 365,
+     "bytes": 275016,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-066",
+     "path": "k.city-records/shards/cities-066.sop",
+     "wires": 352,
+     "bytes": 274609,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-067",
+     "path": "k.city-records/shards/cities-067.sop",
+     "wires": 395,
+     "bytes": 274650,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-068",
+     "path": "k.city-records/shards/cities-068.sop",
+     "wires": 383,
+     "bytes": 274671,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-069",
+     "path": "k.city-records/shards/cities-069.sop",
+     "wires": 337,
+     "bytes": 274378,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-070",
+     "path": "k.city-records/shards/cities-070.sop",
+     "wires": 343,
+     "bytes": 274730,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-071",
+     "path": "k.city-records/shards/cities-071.sop",
+     "wires": 324,
+     "bytes": 274643,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-072",
+     "path": "k.city-records/shards/cities-072.sop",
+     "wires": 334,
+     "bytes": 274870,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-073",
+     "path": "k.city-records/shards/cities-073.sop",
+     "wires": 325,
+     "bytes": 274858,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-074",
+     "path": "k.city-records/shards/cities-074.sop",
+     "wires": 327,
+     "bytes": 274952,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-075",
+     "path": "k.city-records/shards/cities-075.sop",
+     "wires": 349,
+     "bytes": 274016,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-076",
+     "path": "k.city-records/shards/cities-076.sop",
+     "wires": 335,
+     "bytes": 274499,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-077",
+     "path": "k.city-records/shards/cities-077.sop",
+     "wires": 330,
+     "bytes": 275083,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-078",
+     "path": "k.city-records/shards/cities-078.sop",
+     "wires": 339,
+     "bytes": 274874,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-079",
+     "path": "k.city-records/shards/cities-079.sop",
+     "wires": 349,
+     "bytes": 275061,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-080",
+     "path": "k.city-records/shards/cities-080.sop",
+     "wires": 355,
+     "bytes": 274645,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-081",
+     "path": "k.city-records/shards/cities-081.sop",
+     "wires": 341,
+     "bytes": 274337,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-082",
+     "path": "k.city-records/shards/cities-082.sop",
+     "wires": 347,
+     "bytes": 274650,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-083",
+     "path": "k.city-records/shards/cities-083.sop",
+     "wires": 309,
+     "bytes": 275058,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-084",
+     "path": "k.city-records/shards/cities-084.sop",
+     "wires": 307,
+     "bytes": 275073,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-085",
+     "path": "k.city-records/shards/cities-085.sop",
+     "wires": 306,
+     "bytes": 274954,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-086",
+     "path": "k.city-records/shards/cities-086.sop",
+     "wires": 313,
+     "bytes": 275206,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-087",
+     "path": "k.city-records/shards/cities-087.sop",
+     "wires": 323,
+     "bytes": 274664,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-088",
+     "path": "k.city-records/shards/cities-088.sop",
+     "wires": 294,
+     "bytes": 274721,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-089",
+     "path": "k.city-records/shards/cities-089.sop",
+     "wires": 329,
+     "bytes": 274834,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-090",
+     "path": "k.city-records/shards/cities-090.sop",
+     "wires": 301,
+     "bytes": 274496,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-091",
+     "path": "k.city-records/shards/cities-091.sop",
+     "wires": 266,
+     "bytes": 274346,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-092",
+     "path": "k.city-records/shards/cities-092.sop",
+     "wires": 272,
+     "bytes": 274965,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-093",
+     "path": "k.city-records/shards/cities-093.sop",
+     "wires": 303,
+     "bytes": 275086,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-094",
+     "path": "k.city-records/shards/cities-094.sop",
+     "wires": 351,
+     "bytes": 274813,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-095",
+     "path": "k.city-records/shards/cities-095.sop",
+     "wires": 369,
+     "bytes": 274762,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-096",
+     "path": "k.city-records/shards/cities-096.sop",
+     "wires": 374,
+     "bytes": 273786,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/cities-097",
+     "path": "k.city-records/shards/cities-097.sop",
+     "wires": 156,
+     "bytes": 109858,
+     "keys": [],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    },
+    {
+     "id": "k.city-records/shards/countries-001",
+     "path": "k.city-records/shards/countries-001.sop",
+     "wires": 252,
+     "bytes": 137915,
+     "keys": [
+      "ad",
+      "ae",
+      "af",
+      "ag",
+      "ai",
+      "al",
+      "am",
+      "an",
+      "ao",
+      "aq",
+      "ar",
+      "as",
+      "at",
+      "au",
+      "aw",
+      "ax",
+      "az",
+      "ba",
+      "bb",
+      "bd",
+      "be",
+      "bf",
+      "bg",
+      "bh",
+      "bi",
+      "bj",
+      "bl",
+      "bm",
+      "bn",
+      "bo",
+      "bq",
+      "br",
+      "bs",
+      "bt",
+      "bv",
+      "bw",
+      "by",
+      "bz",
+      "ca",
+      "cc",
+      "cd",
+      "cf",
+      "cg",
+      "ch",
+      "ci",
+      "ck",
+      "cl",
+      "cm",
+      "cn",
+      "co",
+      "cr",
+      "cs",
+      "cu",
+      "cv",
+      "cw",
+      "cx",
+      "cy",
+      "cz",
+      "de",
+      "dj",
+      "dk",
+      "dm",
+      "do",
+      "dz",
+      "ec",
+      "ee",
+      "eg",
+      "eh",
+      "er",
+      "es",
+      "et",
+      "fi",
+      "fj",
+      "fk",
+      "fm",
+      "fo",
+      "fr",
+      "ga",
+      "gb",
+      "gd",
+      "ge",
+      "gf",
+      "gg",
+      "gh",
+      "gi",
+      "gl",
+      "gm",
+      "gn",
+      "gp",
+      "gq",
+      "gr",
+      "gs",
+      "gt",
+      "gu",
+      "gw",
+      "gy",
+      "hk",
+      "hm",
+      "hn",
+      "hr",
+      "ht",
+      "hu",
+      "id",
+      "ie",
+      "il",
+      "im",
+      "in",
+      "io",
+      "iq",
+      "ir",
+      "is",
+      "it",
+      "je",
+      "jm",
+      "jo",
+      "jp",
+      "ke",
+      "kg",
+      "kh",
+      "ki",
+      "km",
+      "kn",
+      "kp",
+      "kr",
+      "kw",
+      "ky",
+      "kz",
+      "la",
+      "lb",
+      "lc",
+      "li",
+      "lk",
+      "lr",
+      "ls",
+      "lt",
+      "lu",
+      "lv",
+      "ly",
+      "ma",
+      "mc",
+      "md",
+      "me",
+      "mf",
+      "mg",
+      "mh",
+      "mk",
+      "ml",
+      "mm",
+      "mn",
+      "mo",
+      "mp",
+      "mq",
+      "mr",
+      "ms",
+      "mt",
+      "mu",
+      "mv",
+      "mw",
+      "mx",
+      "my",
+      "mz",
+      "na",
+      "nc",
+      "ne",
+      "nf",
+      "ng",
+      "ni",
+      "nl",
+      "no",
+      "np",
+      "nr",
+      "nu",
+      "nz",
+      "om",
+      "pa",
+      "pe",
+      "pf",
+      "pg",
+      "ph",
+      "pk",
+      "pl",
+      "pm",
+      "pn",
+      "pr",
+      "ps",
+      "pt",
+      "pw",
+      "py",
+      "qa",
+      "re",
+      "ro",
+      "rs",
+      "ru",
+      "rw",
+      "sa",
+      "sb",
+      "sc",
+      "sd",
+      "se",
+      "sg",
+      "sh",
+      "si",
+      "sj",
+      "sk",
+      "sl",
+      "sm",
+      "sn",
+      "so",
+      "sr",
+      "ss",
+      "st",
+      "sv",
+      "sx",
+      "sy",
+      "sz",
+      "tc",
+      "td",
+      "tf",
+      "tg",
+      "th",
+      "tj",
+      "tk",
+      "tl",
+      "tm",
+      "tn",
+      "to",
+      "tr",
+      "tt",
+      "tv",
+      "tw",
+      "tz",
+      "ua",
+      "ug",
+      "um",
+      "us",
+      "uy",
+      "uz",
+      "va",
+      "vc",
+      "ve",
+      "vg",
+      "vi",
+      "vn",
+      "vu",
+      "wf",
+      "ws",
+      "xk",
+      "ye",
+      "yt",
+      "za",
+      "zm",
+      "zw"
+     ],
+     "sources": [
+      "geonames-cities-2026-12-10"
+     ],
+     "license": "CC-BY-4.0",
+     "warnings": []
+    }
+   ],
+   "sources": [
+    "geonames-cities-2026-12-10"
+   ],
+   "licenses": [
+    "CC-BY-4.0"
    ],
    "warnings": []
   },
@@ -46736,7 +48256,7 @@
      "id": "k.kinds/shards/relations-attributes",
      "path": "k.kinds/shards/relations-attributes.sop",
      "wires": 80,
-     "bytes": 15068,
+     "bytes": 15103,
      "keys": [
       "about",
       "age",
@@ -46939,6 +48459,62 @@
      "warnings": []
     },
     {
+     "id": "k.kinds/shards/relations-city-records",
+     "path": "k.kinds/shards/relations-city-records.sop",
+     "wires": 42,
+     "bytes": 8191,
+     "keys": [
+      "admin1_code_source",
+      "admin2_code_source",
+      "admin3_code_source",
+      "admin4_code_source",
+      "alternate_names_source",
+      "area_source",
+      "ascii_name_source",
+      "bytes",
+      "capital_source",
+      "continent_source",
+      "country",
+      "country_code",
+      "currency_code_source",
+      "currency_name_source",
+      "dem_source",
+      "digest",
+      "elevation",
+      "elevation_source",
+      "equivalent_fips_source",
+      "feature_class_source",
+      "feature_code_source",
+      "fips_source",
+      "geoname_id",
+      "iso3_source",
+      "iso_numeric_source",
+      "k.city-records.asset",
+      "k.city-records.city",
+      "k.city-records.country",
+      "languages_source",
+      "latitude_source",
+      "longitude_source",
+      "modified_source",
+      "name",
+      "neighbours_source",
+      "phone_source",
+      "population",
+      "population_source",
+      "postal_format_source",
+      "postal_regex_source",
+      "secondary_country_codes_source",
+      "time_zone_source",
+      "timezone",
+      "tld_source"
+     ],
+     "sources": [
+      "hand-core-1"
+     ],
+     "license": "CC0-1.0",
+     "warnings": []
+    },
+    {
      "id": "k.kinds/shards/relations-colours",
      "path": "k.kinds/shards/relations-colours.sop",
      "wires": 18,
@@ -47032,7 +48608,7 @@
      "id": "k.kinds/shards/relations-diagrams",
      "path": "k.kinds/shards/relations-diagrams.sop",
      "wires": 34,
-     "bytes": 6381,
+     "bytes": 6416,
      "keys": [
       "about",
       "arranged",
@@ -47100,7 +48676,7 @@
      "id": "k.kinds/shards/relations-expect",
      "path": "k.kinds/shards/relations-expect.sop",
      "wires": 37,
-     "bytes": 6616,
+     "bytes": 6651,
      "keys": [
       "about",
       "count_factor",
@@ -47360,7 +48936,7 @@
      "id": "k.kinds/shards/relations-geo",
      "path": "k.kinds/shards/relations-geo.sop",
      "wires": 93,
-     "bytes": 17032,
+     "bytes": 17068,
      "keys": [
       "archipelago",
       "area",
@@ -47789,7 +49365,7 @@
      "id": "k.kinds/shards/relations-procedures",
      "path": "k.kinds/shards/relations-procedures.sop",
      "wires": 77,
-     "bytes": 14139,
+     "bytes": 14184,
      "keys": [
       "about",
       "act",
@@ -48179,7 +49755,7 @@
      "id": "k.kinds/shards/relations-time",
      "path": "k.kinds/shards/relations-time.sop",
      "wires": 68,
-     "bytes": 12913,
+     "bytes": 12947,
      "keys": [
       "about",
       "am_pm",
@@ -48286,7 +49862,7 @@
      "id": "k.kinds/shards/relations-values",
      "path": "k.kinds/shards/relations-values.sop",
      "wires": 24,
-     "bytes": 4717,
+     "bytes": 4752,
      "keys": [
       "about",
       "axis",
@@ -78609,8 +80185,8 @@
     {
      "id": "k.units/shards/measures",
      "path": "k.units/shards/measures.sop",
-     "wires": 396,
-     "bytes": 56536,
+     "wires": 398,
+     "bytes": 56847,
      "keys": [
       "after",
       "age_years_about",
@@ -78743,6 +80319,7 @@
       "k.attributes",
       "k.body",
       "k.charts",
+      "k.city-records",
       "k.commonsense",
       "k.composition2d",
       "k.diagrams",
