@@ -35,6 +35,7 @@ const q = (s) => (/^[a-z][\w.]*$/.test(String(s)) ? String(s) : JSON.stringify(S
 
 // Types that are machinery, not things a composition is about: by world (every type of it) or by type.
 export const MACHINERY = {
+  'k.biographies.asset': 'the immutable shard inventory of a source catalog',
   'k.expect': 'what a planner fills in when a request does not say it', 'k.motion': 'how a drawn face moves over time', 'k.procedures': 'how goals are reached, steps for a planner',
   'k.genres': 'how documents are built', 'k.interest': 'how interest is computed', 'k.story': 'how stories are built',
   'k.layouts': 'where things are placed in a drawing', 'k.drawing': 'the geometry of drawings', 'k.faces': 'the parts of a drawn face',
@@ -62,6 +63,7 @@ export const MACHINE_KEYS = {
 
 // Keys that are identifiers or metadata wherever they stand, by name, each with why.
 export const KEY_NO = [
+  [/^\w+_source$/, 'a preserved source field; narrate the separate public projection'],
   [/^(code\d*|iso\w*|qid|wikidata|id|\w+_id|\w+_code\d*)$/, 'an identifier (a code)'],
   [/^formal$/, 'a formal name, metadata of the name'],
   [/^(source|cite|citations|doi|own|basis|as_of|unsure|approximate|by_word|derived|recognition)$/, 'metadata: where a fact comes from or how sure it is'],

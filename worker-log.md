@@ -6967,3 +6967,5 @@ and all 76 shards with zero errors and zero warnings, mean 7.2 ms per file
 including the schema, maximum 11.0 ms. The pinned source and on-disk SOP
 round-trip matched structurally. The separate distribution preserves the
 original release bytes.
+
+2026-12-10 — k.biographies: mechanically imported the full Pantheon 1.0 PERSON TSV with all 23 source columns and reported birthplace, birth year and precision projections. 11,341 person wires, 51 fact shards and 9,443,341 fact bytes. Validator loaded the schema and 51 fact shards in 996.3 ms with zero warnings. The full validator checked 1,450 files with zero errors. Reconstructed every field from the published SOP. The general narration tool skips preserved raw source fields and this world's shard inventory so country codes and page-view metadata are not presented as prose attributes.
