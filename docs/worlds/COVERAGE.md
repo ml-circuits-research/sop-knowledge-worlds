@@ -53,6 +53,7 @@ How many of the common things are a word of the vocabulary index that leads to a
 | `k.actions` | 22 (1%) |
 | `k.animals` | 166 (11%) |
 | `k.attributes` | 1307 (87%) |
+| `k.biographies` | 3 (0%) |
 | `k.body` | 4 (0%) |
 | `k.charts` | 2 (0%) |
 | `k.colours` | 73 (5%) |
