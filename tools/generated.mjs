@@ -24,7 +24,7 @@ export const OUTPUTS = ['docs/worlds/index.json', 'docs/worlds/vocab.json', 'doc
 // The tools `npm run regenerate` runs (from package.json, so a new build step counts at once).
 export function regeneratingTools(pkg = JSON.parse(readFileSync(join(REPO, 'package.json'), 'utf8'))) {
   const s = `${pkg.scripts.regenerate ?? ''} ${pkg.scripts.build ?? ''}`;
-  return [...new Set(s.match(/tools\/[\w.-]+\.mjs/g) ?? [])].sort();
+  return [...new Set(s.match(/tools\/(?:[\w.-]+\/)*[\w.-]+\.mjs/g) ?? [])].sort();
 }
 
 export function generatedPaths(worlds = scanWorlds(), tools = regeneratingTools()) {

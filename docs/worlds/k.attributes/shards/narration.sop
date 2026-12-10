@@ -1,4 +1,4 @@
-# k.attributes/shards/narration: which keys of the catalog a composition may narrate (476 of 1505 slots of the k.* types), how salient each is and in which form it is said (block 00:05 item 1).
+# k.attributes/shards/narration: which keys of the catalog a composition may narrate (497 of 1529 slots of the k.* types), how salient each is and in which form it is said (block 00:05 item 1).
 # sources: hand-core 1 (computed by rules from the catalog's own facts: k.attributes.typical and found, k.attributes.shows, k.units.measure, k.faces slots, tests/*.questions.jsonl)
 # license: CC0-1.0
 # script: tools/narration-core.mjs
@@ -1074,6 +1074,30 @@
 @k.attributes.narration.k.scenes.surface.part k.attributes.narration type=k.scenes.surface key=part narrate=no salience=0 why="part of the subject of a fact of several keys (red and yellow give orange)" core.source="hand-core 1"
 @k.attributes.narration.k.scenes.surface.surface k.attributes.narration type=k.scenes.surface key=surface narrate=yes salience=0.3 form=relation basis=measured core.source="hand-core 1"
 @k.attributes.narration.k.scenes.light.name k.attributes.narration type=k.scenes.light key=name narrate=no salience=0 why="the name of the thing: the subject, not an attribute" core.source="hand-core 1"
+@k.attributes.narration.k.schema-vocabulary.snapshot.release k.attributes.narration type=k.schema-vocabulary.snapshot key=release narrate=yes salience=0.3 form=text basis=measured core.source="hand-core 1"
+@k.attributes.narration.k.schema-vocabulary.snapshot.origin k.attributes.narration type=k.schema-vocabulary.snapshot key=origin narrate=yes salience=0.3 form=text basis=measured core.source="hand-core 1"
+@k.attributes.narration.k.schema-vocabulary.snapshot.revision k.attributes.narration type=k.schema-vocabulary.snapshot key=revision narrate=yes salience=0.3 form=text basis=measured core.source="hand-core 1"
+@k.attributes.narration.k.schema-vocabulary.snapshot.digest k.attributes.narration type=k.schema-vocabulary.snapshot key=digest narrate=yes salience=0.3 form=text basis=measured core.source="hand-core 1"
+@k.attributes.narration.k.schema-vocabulary.snapshot.bytes k.attributes.narration type=k.schema-vocabulary.snapshot key=bytes narrate=yes salience=0.3 form=count basis=measured core.source="hand-core 1"
+@k.attributes.narration.k.schema-vocabulary.snapshot.nodes k.attributes.narration type=k.schema-vocabulary.snapshot key=nodes narrate=yes salience=0.3 form=measure basis=measured core.source="hand-core 1"
+@k.attributes.narration.k.schema-vocabulary.term.identifier k.attributes.narration type=k.schema-vocabulary.term key=identifier narrate=yes salience=0.3 form=text basis=measured core.source="hand-core 1"
+@k.attributes.narration.k.schema-vocabulary.term.iri k.attributes.narration type=k.schema-vocabulary.term key=iri narrate=yes salience=0.3 form=text basis=measured core.source="hand-core 1"
+@k.attributes.narration.k.schema-vocabulary.term.ordinal k.attributes.narration type=k.schema-vocabulary.term key=ordinal narrate=yes salience=0.3 form=measure basis=measured core.source="hand-core 1"
+@k.attributes.narration.k.schema-vocabulary.value.owner k.attributes.narration type=k.schema-vocabulary.value key=owner narrate=no salience=0 why="its values are catalog ids or codes" core.source="hand-core 1"
+@k.attributes.narration.k.schema-vocabulary.value.predicate k.attributes.narration type=k.schema-vocabulary.value key=predicate narrate=yes salience=0.27 form=text basis=measured core.source="hand-core 1"
+@k.attributes.narration.k.schema-vocabulary.value.ordinal k.attributes.narration type=k.schema-vocabulary.value key=ordinal narrate=yes salience=0.3 form=measure basis=measured core.source="hand-core 1"
+@k.attributes.narration.k.schema-vocabulary.value.mode k.attributes.narration type=k.schema-vocabulary.value key=mode narrate=yes salience=0.3 form=text basis=measured core.source="hand-core 1"
+@k.attributes.narration.k.schema-vocabulary.value.lexical k.attributes.narration type=k.schema-vocabulary.value key=lexical narrate=yes salience=0.2 form=text basis=measured core.source="hand-core 1"
+@k.attributes.narration.k.schema-vocabulary.reference.iri k.attributes.narration type=k.schema-vocabulary.reference key=iri narrate=yes salience=0.3 form=text basis=measured core.source="hand-core 1"
+@k.attributes.narration.k.schema-vocabulary.reference.resolved k.attributes.narration type=k.schema-vocabulary.reference key=resolved narrate=yes salience=0.3 form=relation basis=measured core.source="hand-core 1"
+@k.attributes.narration.k.schema-vocabulary.relation.subject k.attributes.narration type=k.schema-vocabulary.relation key=subject narrate=no salience=0 why="its values are catalog ids or codes" core.source="hand-core 1"
+@k.attributes.narration.k.schema-vocabulary.relation.predicate k.attributes.narration type=k.schema-vocabulary.relation key=predicate narrate=yes salience=0.3 form=text basis=measured core.source="hand-core 1"
+@k.attributes.narration.k.schema-vocabulary.relation.target k.attributes.narration type=k.schema-vocabulary.relation key=target narrate=no salience=0 why="its values are catalog ids or codes" core.source="hand-core 1"
+@k.attributes.narration.k.schema-vocabulary.relation.identifier k.attributes.narration type=k.schema-vocabulary.relation key=identifier narrate=yes salience=0.3 form=text basis=measured core.source="hand-core 1"
+@k.attributes.narration.k.schema-vocabulary.relation.ordinal k.attributes.narration type=k.schema-vocabulary.relation key=ordinal narrate=yes salience=0.3 form=measure basis=measured core.source="hand-core 1"
+@k.attributes.narration.k.schema-vocabulary.shard.filename k.attributes.narration type=k.schema-vocabulary.shard key=filename narrate=yes salience=0 form=text basis=measured core.source="hand-core 1"
+@k.attributes.narration.k.schema-vocabulary.shard.digest k.attributes.narration type=k.schema-vocabulary.shard key=digest narrate=yes salience=0 form=text basis=measured core.source="hand-core 1"
+@k.attributes.narration.k.schema-vocabulary.shard.bytes k.attributes.narration type=k.schema-vocabulary.shard key=bytes narrate=yes salience=0 form=count basis=measured core.source="hand-core 1"
 @k.attributes.narration.k.shapes.shape.kind k.attributes.narration type=k.shapes.shape key=kind narrate=yes salience=0.4 form=kind basis=measured core.source="hand-core 1"
 @k.attributes.narration.k.shapes.shape.sides k.attributes.narration type=k.shapes.shape key=sides narrate=yes salience=0.31 form=count basis=measured core.source="hand-core 1"
 @k.attributes.narration.k.shapes.shape.corners k.attributes.narration type=k.shapes.shape key=corners narrate=yes salience=0.36 form=count basis=measured core.source="hand-core 1"

@@ -6956,3 +6956,14 @@ npm run test:changed: 491 tests, 0 failing.
 
 - 2026-11-25 — INTEGRATE-2: added 3 source-field slots, 3 span-key means mappings and 3 owned vocabulary wires; preserved axis titles, page position, grouping and concrete series. Completed x/y axis-label vocabulary after a public-reader coverage failure. All additions are in existing shards.
 - Checks: changed-path gate 17 files, 121 pass / 0 fail (32 s); native request-worlds 5/5; independent raw conversion round trips retain new fields/evidence; public canonical-candidate replay recognizes xField, yField, seriesDimension and both axis titles (5/5). Field resolution and rendering remain separate.
+
+## Schema.org 30.1 full vocabulary import
+
+The pinned official all-HTTPS release yields 3,259 nodes, 15,926 original
+record predicates, 26,898 typed value wires, 11,482 directly queryable IRI
+relations and 5,031 shard-local anchors. The 76 shards contain 46,671 wires
+and 15,411,917 uncompressed bytes. Pinned sopworld loaded the world schema
+and all 76 shards with zero errors and zero warnings, mean 7.2 ms per file
+including the schema, maximum 11.0 ms. The pinned source and on-disk SOP
+round-trip matched structurally. The separate distribution preserves the
+original release bytes.

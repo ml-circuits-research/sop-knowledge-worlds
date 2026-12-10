@@ -1,8 +1,14 @@
-# k.units/shards/measures: in which unit the numbers of every knowledge world are given (w.reader.en, k.geo, k.animals, k.music, k.body, k.space, k.objects, k.faces, k.drawing, k.composition2d, k.layouts, k.spatial2d, k.wearables, k.actions, k.words, k.attributes, k.commonsense, k.parts, k.people, k.scenes, k.expect, k.shapes, k.time, k.units, k.values, w.lang.en, k.motion, w.lang.ro, k.interest, k.genres, k.charts, k.styles, k.diagrams, k.story, k.procedures): 390 slots, each with its unit, with what it counts, as a place in an order, as a position in a frame, or as a plain number.
+# k.units/shards/measures: in which unit the numbers of every knowledge world are given (k.schema-vocabulary, w.reader.en, k.geo, k.animals, k.music, k.body, k.space, k.objects, k.faces, k.drawing, k.composition2d, k.layouts, k.spatial2d, k.wearables, k.actions, k.words, k.attributes, k.commonsense, k.parts, k.people, k.scenes, k.expect, k.shapes, k.time, k.units, k.values, w.lang.en, k.motion, w.lang.ro, k.interest, k.genres, k.charts, k.styles, k.diagrams, k.story, k.procedures): 396 slots, each with its unit, with what it counts, as a place in an order, as a position in a frame, or as a plain number.
 # sources: hand-core 1 (hand-written in this repository: tools/measures-core.mjs)
 # license: CC0-1.0
 # script: tools/measures-core.mjs
 
+@k.units.measure.k.schema-vocabulary.snapshot.bytes k.units.measure world=k.schema-vocabulary type=snapshot key=bytes counts=byte core.source="hand-core 1"
+@k.units.measure.k.schema-vocabulary.snapshot.nodes k.units.measure world=k.schema-vocabulary type=snapshot key=nodes counts="source node" core.source="hand-core 1"
+@k.units.measure.k.schema-vocabulary.term.ordinal k.units.measure world=k.schema-vocabulary type=term key=ordinal ordinal=true core.source="hand-core 1"
+@k.units.measure.k.schema-vocabulary.value.ordinal k.units.measure world=k.schema-vocabulary type=value key=ordinal ordinal=true core.source="hand-core 1"
+@k.units.measure.k.schema-vocabulary.relation.ordinal k.units.measure world=k.schema-vocabulary type=relation key=ordinal ordinal=true core.source="hand-core 1"
+@k.units.measure.k.schema-vocabulary.shard.bytes k.units.measure world=k.schema-vocabulary type=shard key=bytes counts=byte core.source="hand-core 1"
 @k.units.measure.w.reader.en.node.index k.units.measure world=w.reader.en type=node key=index ordinal=true core.source="hand-core 1"
 @k.units.measure.w.reader.en.step.at k.units.measure world=w.reader.en type=step key=at ordinal=true core.source="hand-core 1"
 @k.units.measure.w.reader.en.step.index k.units.measure world=w.reader.en type=step key=index ordinal=true core.source="hand-core 1"

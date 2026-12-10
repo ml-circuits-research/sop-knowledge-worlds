@@ -22620,6 +22620,11 @@
  "bytantay": [
   "k.geo/shards/europe"
  ],
+ "bytes": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-schema-vocabulary",
+  "k.units/shards/measures"
+ ],
  "bzd": [
   "k.units/shards/currencies",
   "k.units/shards/currency-words"
@@ -42312,6 +42317,8 @@
   "k.actions/shards/actions-make-change"
  ],
  "digest": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-schema-vocabulary",
   "k.words/shards/di",
   "k.words/shards/frequency-d"
  ],
@@ -54610,6 +54617,10 @@
   "k.kinds/shards/head",
   "k.objects/shards/noto-office-01",
   "k.scenes/shards/things-f"
+ ],
+ "filename": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-schema-vocabulary"
  ],
  "filet": [
   "k.words/shards/fi",
@@ -73332,6 +73343,8 @@
   "k.scenes/shards/things-i"
  ],
  "identifier": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-schema-vocabulary",
   "w.diagram/schema.sop",
   "w.meetings/schema.sop"
  ],
@@ -75586,6 +75599,10 @@
  ],
  "irene": [
   "k.people/shards/given-names-i"
+ ],
+ "iri": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-schema-vocabulary"
  ],
  "irina": [
   "k.people/shards/given-names-i"
@@ -79285,6 +79302,33 @@
  ],
  "k.scenes.thing.size": [
   "k.kinds/shards/structures"
+ ],
+ "k.schema-vocabulary": [
+  "k.units/shards/measures"
+ ],
+ "k.schema-vocabulary.reference": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-schema-vocabulary"
+ ],
+ "k.schema-vocabulary.relation": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-schema-vocabulary"
+ ],
+ "k.schema-vocabulary.shard": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-schema-vocabulary"
+ ],
+ "k.schema-vocabulary.snapshot": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-schema-vocabulary"
+ ],
+ "k.schema-vocabulary.term": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-schema-vocabulary"
+ ],
+ "k.schema-vocabulary.value": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-schema-vocabulary"
  ],
  "k.shapes": [
   "k.units/shards/measures"
@@ -86644,6 +86688,10 @@
  ],
  "lewis and harris": [
   "k.geo/shards/islands-europe"
+ ],
+ "lexical": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-schema-vocabulary"
  ],
  "lexicographer file": [
   "k.words/schema.sop"
@@ -96213,6 +96261,7 @@
  "mode": [
   "k.attributes/shards/narration",
   "k.kinds/shards/relations-music",
+  "k.kinds/shards/relations-schema-vocabulary",
   "k.music/schema.sop",
   "k.words/shards/frequency-m",
   "k.words/shards/mo",
@@ -101698,6 +101747,7 @@
   "k.attributes/shards/narration",
   "k.diagrams/schema.sop",
   "k.kinds/shards/relations-diagrams",
+  "k.kinds/shards/relations-schema-vocabulary",
   "k.units/shards/measures",
   "w.diagram/schema.sop"
  ],
@@ -105023,6 +105073,7 @@
  "ordinal": [
   "k.attributes/shards/narration",
   "k.charts/shards/charts",
+  "k.kinds/shards/relations-schema-vocabulary",
   "k.kinds/shards/relations-units",
   "k.units/schema.sop",
   "k.units/shards/measures",
@@ -105169,6 +105220,8 @@
   "k.kinds/shards/wordnet-2"
  ],
  "origin": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-schema-vocabulary",
   "k.words/shards/frequency-o",
   "k.words/shards/or",
   "w.request/schema.sop"
@@ -105945,7 +105998,9 @@
   "k.words/shards/ow"
  ],
  "owner": [
+  "k.attributes/shards/narration",
   "k.attributes/shards/typical",
+  "k.kinds/shards/relations-schema-vocabulary",
   "k.kinds/shards/wordnet-2",
   "k.words/shards/frequency-o",
   "k.words/shards/ow",
@@ -114571,6 +114626,8 @@
   "k.words/shards/pr"
  ],
  "predicate": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-schema-vocabulary",
   "w.request/schema.sop"
  ],
  "predict": [
@@ -119582,6 +119639,8 @@
   "k.words/shards/re"
  ],
  "release": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-schema-vocabulary",
   "k.words/shards/frequency-r",
   "k.words/shards/re"
  ],
@@ -120525,6 +120584,10 @@
   "k.words/shards/frequency-r",
   "k.words/shards/re"
  ],
+ "resolved": [
+  "k.attributes/shards/narration",
+  "k.kinds/shards/relations-schema-vocabulary"
+ ],
  "resort": [
   "k.words/shards/frequency-r",
   "k.words/shards/re",
@@ -120843,6 +120906,7 @@
  ],
  "revision": [
   "k.attributes/shards/narration",
+  "k.kinds/shards/relations-schema-vocabulary",
   "k.kinds/shards/relations-spatial2d",
   "k.spatial2d/schema.sop",
   "k.units/shards/measures",
@@ -130626,6 +130690,9 @@
   "k.words/shards/frequency-s",
   "k.words/shards/sh"
  ],
+ "shard": [
+  "k.units/shards/measures"
+ ],
  "share": [
   "k.actions/shards/actions-body-social-nature",
   "k.actions/shards/verbs-send",
@@ -134580,6 +134647,7 @@
  "snapshot": [
   "k.attributes/shards/same-s",
   "k.objects/shards/stand-ins-wordnet",
+  "k.units/shards/measures",
   "k.words/shards/frequency-s",
   "k.words/shards/sn"
  ],
@@ -140071,6 +140139,7 @@
   "k.charts/shards/categories",
   "k.kinds/schema.sop",
   "k.kinds/shards/relations-composition2d",
+  "k.kinds/shards/relations-schema-vocabulary",
   "k.kinds/shards/relations-spatial2d",
   "k.spatial2d/schema.sop",
   "k.words/shards/frequency-s",
@@ -143376,6 +143445,7 @@
  "target": [
   "k.actions/shards/acts",
   "k.attributes/shards/narration",
+  "k.kinds/shards/relations-schema-vocabulary",
   "k.kinds/shards/relations-story",
   "k.layouts/shards/layouts",
   "k.procedures/shards/compose",
@@ -144477,6 +144547,7 @@
   "k.people/shards/given-names-t"
  ],
  "term": [
+  "k.units/shards/measures",
   "k.words/shards/frequency-t",
   "k.words/shards/te"
  ],

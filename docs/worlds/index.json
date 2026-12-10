@@ -1,5 +1,5 @@
 {
- "version": "2aa487c1a325",
+ "version": "c47aa483c00e",
  "sopworld": "747b51e",
  "worlds": [
   {
@@ -4711,8 +4711,8 @@
     {
      "id": "k.attributes/shards/narration",
      "path": "k.attributes/shards/narration.sop",
-     "wires": 1505,
-     "bytes": 291764,
+     "wires": 1529,
+     "bytes": 296675,
      "keys": [
       "a",
       "about",
@@ -4771,6 +4771,7 @@
       "brow_above",
       "by",
       "by_word",
+      "bytes",
       "can",
       "cannot",
       "capital",
@@ -4832,6 +4833,7 @@
       "diameter_about",
       "diet",
       "differs",
+      "digest",
       "dimension",
       "direct_speech",
       "distance_about",
@@ -4888,6 +4890,7 @@
       "feel",
       "figure",
       "figure_slot",
+      "filename",
       "fill",
       "filler",
       "fills",
@@ -4951,6 +4954,7 @@
       "how",
       "howto",
       "hue",
+      "identifier",
       "ignore_case",
       "in",
       "independent",
@@ -4958,6 +4962,7 @@
       "instance",
       "instance_of",
       "invert",
+      "iri",
       "is",
       "is_a",
       "k.actions.act",
@@ -5122,6 +5127,12 @@
       "k.scenes.support",
       "k.scenes.surface",
       "k.scenes.thing",
+      "k.schema-vocabulary.reference",
+      "k.schema-vocabulary.relation",
+      "k.schema-vocabulary.shard",
+      "k.schema-vocabulary.snapshot",
+      "k.schema-vocabulary.term",
+      "k.schema-vocabulary.value",
       "k.shapes.shape",
       "k.space.body",
       "k.space.kind",
@@ -5209,6 +5220,7 @@
       "length_unit",
       "letter",
       "level",
+      "lexical",
       "lies",
       "light_years_about",
       "lighter",
@@ -5297,11 +5309,13 @@
       "ordered",
       "ordinal",
       "organ",
+      "origin",
       "other",
       "outline",
       "overcome_by",
       "overlap",
       "own",
+      "owner",
       "pair",
       "paragraph_max",
       "paragraph_min",
@@ -5327,6 +5341,7 @@
       "population",
       "pos",
       "pose",
+      "predicate",
       "present",
       "price_class",
       "priority",
@@ -5348,10 +5363,12 @@
       "relation",
       "relationship",
       "relative",
+      "release",
       "remove",
       "repeat_max",
       "repeat_min",
       "required",
+      "resolved",
       "result",
       "revision",
       "rgb",
@@ -35789,6 +35806,42 @@
      "warnings": []
     },
     {
+     "id": "k.kinds/shards/relations-schema-vocabulary",
+     "path": "k.kinds/shards/relations-schema-vocabulary.sop",
+     "wires": 24,
+     "bytes": 4979,
+     "keys": [
+      "bytes",
+      "digest",
+      "filename",
+      "identifier",
+      "iri",
+      "k.schema-vocabulary.reference",
+      "k.schema-vocabulary.relation",
+      "k.schema-vocabulary.shard",
+      "k.schema-vocabulary.snapshot",
+      "k.schema-vocabulary.term",
+      "k.schema-vocabulary.value",
+      "lexical",
+      "mode",
+      "nodes",
+      "ordinal",
+      "origin",
+      "owner",
+      "predicate",
+      "release",
+      "resolved",
+      "revision",
+      "subject",
+      "target"
+     ],
+     "sources": [
+      "hand-core-1"
+     ],
+     "license": "CC0-1.0",
+     "warnings": []
+    },
+    {
      "id": "k.kinds/shards/relations-shapes",
      "path": "k.kinds/shards/relations-shapes.sop",
      "wires": 14,
@@ -63787,6 +63840,942 @@
    "warnings": []
   },
   {
+   "id": "k.schema-vocabulary",
+   "version": "1",
+   "schema": "k.schema-vocabulary/schema.sop",
+   "exports": [
+    "k.schema-vocabulary.reference",
+    "k.schema-vocabulary.relation",
+    "k.schema-vocabulary.shard",
+    "k.schema-vocabulary.snapshot",
+    "k.schema-vocabulary.term",
+    "k.schema-vocabulary.value"
+   ],
+   "depends": [],
+   "indexedFields": {},
+   "shards": [
+    {
+     "id": "k.schema-vocabulary/shards/graph-context",
+     "path": "k.schema-vocabulary/shards/graph-context.sop",
+     "wires": 75,
+     "bytes": 17729,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-external-01",
+     "path": "k.schema-vocabulary/shards/graph-external-01.sop",
+     "wires": 701,
+     "bytes": 224280,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-3-01",
+     "path": "k.schema-vocabulary/shards/graph-terms-3-01.sop",
+     "wires": 14,
+     "bytes": 5214,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-a-01",
+     "path": "k.schema-vocabulary/shards/graph-terms-a-01.sop",
+     "wires": 784,
+     "bytes": 260240,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-a-02",
+     "path": "k.schema-vocabulary/shards/graph-terms-a-02.sop",
+     "wires": 752,
+     "bytes": 247837,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-a-03",
+     "path": "k.schema-vocabulary/shards/graph-terms-a-03.sop",
+     "wires": 770,
+     "bytes": 252539,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-a-04",
+     "path": "k.schema-vocabulary/shards/graph-terms-a-04.sop",
+     "wires": 779,
+     "bytes": 254175,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-a-05",
+     "path": "k.schema-vocabulary/shards/graph-terms-a-05.sop",
+     "wires": 789,
+     "bytes": 258847,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-a-06",
+     "path": "k.schema-vocabulary/shards/graph-terms-a-06.sop",
+     "wires": 23,
+     "bytes": 7322,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-b-01",
+     "path": "k.schema-vocabulary/shards/graph-terms-b-01.sop",
+     "wires": 761,
+     "bytes": 253201,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-b-02",
+     "path": "k.schema-vocabulary/shards/graph-terms-b-02.sop",
+     "wires": 794,
+     "bytes": 259783,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-b-03",
+     "path": "k.schema-vocabulary/shards/graph-terms-b-03.sop",
+     "wires": 315,
+     "bytes": 103097,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-c-01",
+     "path": "k.schema-vocabulary/shards/graph-terms-c-01.sop",
+     "wires": 768,
+     "bytes": 257166,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-c-02",
+     "path": "k.schema-vocabulary/shards/graph-terms-c-02.sop",
+     "wires": 772,
+     "bytes": 252680,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-c-03",
+     "path": "k.schema-vocabulary/shards/graph-terms-c-03.sop",
+     "wires": 786,
+     "bytes": 257983,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-c-04",
+     "path": "k.schema-vocabulary/shards/graph-terms-c-04.sop",
+     "wires": 786,
+     "bytes": 258497,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-c-05",
+     "path": "k.schema-vocabulary/shards/graph-terms-c-05.sop",
+     "wires": 621,
+     "bytes": 209973,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-d-01",
+     "path": "k.schema-vocabulary/shards/graph-terms-d-01.sop",
+     "wires": 772,
+     "bytes": 260023,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-d-02",
+     "path": "k.schema-vocabulary/shards/graph-terms-d-02.sop",
+     "wires": 788,
+     "bytes": 258868,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-d-03",
+     "path": "k.schema-vocabulary/shards/graph-terms-d-03.sop",
+     "wires": 794,
+     "bytes": 260136,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-d-04",
+     "path": "k.schema-vocabulary/shards/graph-terms-d-04.sop",
+     "wires": 392,
+     "bytes": 126975,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-e-01",
+     "path": "k.schema-vocabulary/shards/graph-terms-e-01.sop",
+     "wires": 766,
+     "bytes": 256697,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-e-02",
+     "path": "k.schema-vocabulary/shards/graph-terms-e-02.sop",
+     "wires": 775,
+     "bytes": 256119,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-e-03",
+     "path": "k.schema-vocabulary/shards/graph-terms-e-03.sop",
+     "wires": 779,
+     "bytes": 257483,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-e-04",
+     "path": "k.schema-vocabulary/shards/graph-terms-e-04.sop",
+     "wires": 113,
+     "bytes": 36248,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-f-01",
+     "path": "k.schema-vocabulary/shards/graph-terms-f-01.sop",
+     "wires": 771,
+     "bytes": 255710,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-f-02",
+     "path": "k.schema-vocabulary/shards/graph-terms-f-02.sop",
+     "wires": 449,
+     "bytes": 148462,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-g-01",
+     "path": "k.schema-vocabulary/shards/graph-terms-g-01.sop",
+     "wires": 783,
+     "bytes": 259858,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-g-02",
+     "path": "k.schema-vocabulary/shards/graph-terms-g-02.sop",
+     "wires": 396,
+     "bytes": 132275,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-h-01",
+     "path": "k.schema-vocabulary/shards/graph-terms-h-01.sop",
+     "wires": 772,
+     "bytes": 254504,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-h-02",
+     "path": "k.schema-vocabulary/shards/graph-terms-h-02.sop",
+     "wires": 770,
+     "bytes": 256072,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-h-03",
+     "path": "k.schema-vocabulary/shards/graph-terms-h-03.sop",
+     "wires": 350,
+     "bytes": 113717,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-i-01",
+     "path": "k.schema-vocabulary/shards/graph-terms-i-01.sop",
+     "wires": 770,
+     "bytes": 260117,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-i-02",
+     "path": "k.schema-vocabulary/shards/graph-terms-i-02.sop",
+     "wires": 785,
+     "bytes": 260266,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-i-03",
+     "path": "k.schema-vocabulary/shards/graph-terms-i-03.sop",
+     "wires": 782,
+     "bytes": 257955,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-i-04",
+     "path": "k.schema-vocabulary/shards/graph-terms-i-04.sop",
+     "wires": 497,
+     "bytes": 163158,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-j-01",
+     "path": "k.schema-vocabulary/shards/graph-terms-j-01.sop",
+     "wires": 189,
+     "bytes": 61691,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-k-01",
+     "path": "k.schema-vocabulary/shards/graph-terms-k-01.sop",
+     "wires": 141,
+     "bytes": 45967,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-l-01",
+     "path": "k.schema-vocabulary/shards/graph-terms-l-01.sop",
+     "wires": 777,
+     "bytes": 253962,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-l-02",
+     "path": "k.schema-vocabulary/shards/graph-terms-l-02.sop",
+     "wires": 755,
+     "bytes": 257699,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-l-03",
+     "path": "k.schema-vocabulary/shards/graph-terms-l-03.sop",
+     "wires": 444,
+     "bytes": 145146,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-m-01",
+     "path": "k.schema-vocabulary/shards/graph-terms-m-01.sop",
+     "wires": 760,
+     "bytes": 259058,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-m-02",
+     "path": "k.schema-vocabulary/shards/graph-terms-m-02.sop",
+     "wires": 767,
+     "bytes": 253459,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-m-03",
+     "path": "k.schema-vocabulary/shards/graph-terms-m-03.sop",
+     "wires": 776,
+     "bytes": 256052,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-m-04",
+     "path": "k.schema-vocabulary/shards/graph-terms-m-04.sop",
+     "wires": 696,
+     "bytes": 229446,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-n-01",
+     "path": "k.schema-vocabulary/shards/graph-terms-n-01.sop",
+     "wires": 767,
+     "bytes": 256383,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-n-02",
+     "path": "k.schema-vocabulary/shards/graph-terms-n-02.sop",
+     "wires": 690,
+     "bytes": 228546,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-o-01",
+     "path": "k.schema-vocabulary/shards/graph-terms-o-01.sop",
+     "wires": 744,
+     "bytes": 248531,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-o-02",
+     "path": "k.schema-vocabulary/shards/graph-terms-o-02.sop",
+     "wires": 715,
+     "bytes": 234139,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-p-01",
+     "path": "k.schema-vocabulary/shards/graph-terms-p-01.sop",
+     "wires": 777,
+     "bytes": 257105,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-p-02",
+     "path": "k.schema-vocabulary/shards/graph-terms-p-02.sop",
+     "wires": 778,
+     "bytes": 259553,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-p-03",
+     "path": "k.schema-vocabulary/shards/graph-terms-p-03.sop",
+     "wires": 790,
+     "bytes": 257338,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-p-04",
+     "path": "k.schema-vocabulary/shards/graph-terms-p-04.sop",
+     "wires": 784,
+     "bytes": 257550,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-p-05",
+     "path": "k.schema-vocabulary/shards/graph-terms-p-05.sop",
+     "wires": 787,
+     "bytes": 258415,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-p-06",
+     "path": "k.schema-vocabulary/shards/graph-terms-p-06.sop",
+     "wires": 199,
+     "bytes": 65526,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-q-01",
+     "path": "k.schema-vocabulary/shards/graph-terms-q-01.sop",
+     "wires": 236,
+     "bytes": 76397,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-r-01",
+     "path": "k.schema-vocabulary/shards/graph-terms-r-01.sop",
+     "wires": 777,
+     "bytes": 258362,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-r-02",
+     "path": "k.schema-vocabulary/shards/graph-terms-r-02.sop",
+     "wires": 794,
+     "bytes": 259300,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-r-03",
+     "path": "k.schema-vocabulary/shards/graph-terms-r-03.sop",
+     "wires": 769,
+     "bytes": 252795,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-r-04",
+     "path": "k.schema-vocabulary/shards/graph-terms-r-04.sop",
+     "wires": 278,
+     "bytes": 89825,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-s-01",
+     "path": "k.schema-vocabulary/shards/graph-terms-s-01.sop",
+     "wires": 761,
+     "bytes": 258028,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-s-02",
+     "path": "k.schema-vocabulary/shards/graph-terms-s-02.sop",
+     "wires": 770,
+     "bytes": 256214,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-s-03",
+     "path": "k.schema-vocabulary/shards/graph-terms-s-03.sop",
+     "wires": 775,
+     "bytes": 254974,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-s-04",
+     "path": "k.schema-vocabulary/shards/graph-terms-s-04.sop",
+     "wires": 783,
+     "bytes": 258091,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-s-05",
+     "path": "k.schema-vocabulary/shards/graph-terms-s-05.sop",
+     "wires": 797,
+     "bytes": 259497,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-t-01",
+     "path": "k.schema-vocabulary/shards/graph-terms-t-01.sop",
+     "wires": 786,
+     "bytes": 258025,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-t-02",
+     "path": "k.schema-vocabulary/shards/graph-terms-t-02.sop",
+     "wires": 765,
+     "bytes": 253101,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-t-03",
+     "path": "k.schema-vocabulary/shards/graph-terms-t-03.sop",
+     "wires": 524,
+     "bytes": 169222,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-u-01",
+     "path": "k.schema-vocabulary/shards/graph-terms-u-01.sop",
+     "wires": 613,
+     "bytes": 203083,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-v-01",
+     "path": "k.schema-vocabulary/shards/graph-terms-v-01.sop",
+     "wires": 775,
+     "bytes": 254458,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-v-02",
+     "path": "k.schema-vocabulary/shards/graph-terms-v-02.sop",
+     "wires": 294,
+     "bytes": 96811,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-w-01",
+     "path": "k.schema-vocabulary/shards/graph-terms-w-01.sop",
+     "wires": 759,
+     "bytes": 255050,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-w-02",
+     "path": "k.schema-vocabulary/shards/graph-terms-w-02.sop",
+     "wires": 359,
+     "bytes": 117154,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-x-01",
+     "path": "k.schema-vocabulary/shards/graph-terms-x-01.sop",
+     "wires": 51,
+     "bytes": 16293,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-y-01",
+     "path": "k.schema-vocabulary/shards/graph-terms-y-01.sop",
+     "wires": 59,
+     "bytes": 19320,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    },
+    {
+     "id": "k.schema-vocabulary/shards/graph-terms-z-01",
+     "path": "k.schema-vocabulary/shards/graph-terms-z-01.sop",
+     "wires": 16,
+     "bytes": 5145,
+     "keys": [],
+     "sources": [
+      "schema-org-30.1"
+     ],
+     "license": "CC-BY-SA-3.0",
+     "warnings": []
+    }
+   ],
+   "sources": [
+    "schema-org-30.1"
+   ],
+   "licenses": [
+    "CC-BY-SA-3.0"
+   ],
+   "warnings": []
+  },
+  {
    "id": "k.shapes",
    "version": "2",
    "schema": "k.shapes/schema.sop",
@@ -65530,8 +66519,8 @@
     {
      "id": "k.units/shards/measures",
      "path": "k.units/shards/measures.sop",
-     "wires": 390,
-     "bytes": 55575,
+     "wires": 396,
+     "bytes": 56536,
      "keys": [
       "after",
       "age_years_about",
@@ -65564,6 +66553,7 @@
       "brightness",
       "brow_above",
       "by",
+      "bytes",
       "calc",
       "canon",
       "categories_max",
@@ -65680,6 +66670,7 @@
       "k.people",
       "k.procedures",
       "k.scenes",
+      "k.schema-vocabulary",
       "k.shapes",
       "k.space",
       "k.spatial2d",
@@ -65805,6 +66796,7 @@
       "set",
       "shade",
       "shape",
+      "shard",
       "sharps",
       "sides",
       "size_about",
@@ -65812,6 +66804,7 @@
       "size_rank",
       "skeleton",
       "slot",
+      "snapshot",
       "source",
       "south",
       "span",
@@ -65828,6 +66821,7 @@
       "subject_y",
       "swatch",
       "temperature_about",
+      "term",
       "terrain",
       "terrain_part",
       "theme",
